@@ -1,0 +1,27 @@
+{
+  "word": "school",
+  "phonetic": "/skuːl/",
+  "meaning": "学校",
+  "homophone": "死酷",
+  "memory_hook": "学校作业太多，死酷！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy in pajamas is lying on his bed, holding a backpack. He looks terrified and shouts in Chinese: \"妈妈我不想去学校！作业太多了！\" His mom stands at the door, arms crossed, and says in Chinese: \"不行，今天必须去！\" The boy collapses on the bed dramatically, covers his face. Vibrant colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy sitting up in bed, suddenly has a lightbulb moment, eyes widen with realization. He says the English word: \"school!\" Then says in Chinese: \"学校就是死酷！作业多到死，太酷了！\" He laughs sarcastically and gives a thumbs down to the camera. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "realistic, dark lighting, scary, horror, sad, low quality, blurry, text overlay, multiple scenes",
+  "voiceover": {
+    "hook": "男孩喊：妈妈我不想去学校！作业太多了！妈妈答：不行，今天必须去！",
+    "main": "男孩恍然大悟说英文：school！然后说中文：学校就是死酷！",
+    "cta": "男孩大笑说：作业多到死，太酷了！记得点赞收藏哦！"
+  },
+  "title": "学校=死酷？😂笑到肚子疼",
+  "description": "英语单词school的谐音记忆法，死酷！孩子一看就记住！#英语启蒙 #趣味英语",
+  "tags": [
+    "英语单词",
+    "谐音记忆",
+    "儿童英语",
+    "趣味学习",
+    "英语启蒙"
+  ],
+  "duration": 10,
+  "episode_number": 57,
+  "_source_word": "school"
+}

@@ -1,0 +1,27 @@
+{
+  "word": "dragon",
+  "phonetic": "/ˈdræɡən/",
+  "meaning": "龙",
+  "homophone": "拽根",
+  "memory_hook": "拽根拽根，龙最拽！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A little boy in a superhero cape is playing in a backyard. He pretends to fight an invisible monster, making funny kung-fu moves. His friend points to a tree and says in Chinese: \"快看！树上有个怪物！\" The boy strikes a pose and says in Chinese: \"别怕！我来把它拽下来！\" He grabs a tree branch and pulls hard, face turning red. Vibrant colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little boy in the backyard, still pulling the branch. Suddenly a friendly cartoon dragon pops out from behind the tree, smiling. The boy falls backwards in surprise. He sits up, scratches his head, and says the English word: \"dragon!\" Then says in Chinese: \"原来拽根就是龙啊！\" He gives a thumbs up to the camera and says in Chinese: \"龙最拽了！\" Camera zoom in, comedic timing, bright colors.",
+  "negative_prompt": "scary, dark, violent, realistic, low quality, blurry, text on screen, multiple scenes",
+  "voiceover": {
+    "hook": "快看！树上有个怪物！别怕！我来把它拽下来！",
+    "main": "dragon！原来拽根就是龙啊！",
+    "cta": "龙最拽了！"
+  },
+  "title": "拽根就是龙！太拽了！",
+  "description": "原来dragon就是拽根！记住这个谐音，龙最拽了！ #英语启蒙 #趣味记单词 #儿童英语",
+  "tags": [
+    "英语启蒙",
+    "趣味记单词",
+    "儿童英语",
+    "谐音记忆",
+    "龙年"
+  ],
+  "duration": 10,
+  "episode_number": 60,
+  "_source_word": "dragon"
+}

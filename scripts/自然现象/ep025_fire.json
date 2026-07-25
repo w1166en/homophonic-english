@@ -1,0 +1,27 @@
+{
+  "word": "fire",
+  "phonetic": "/faɪər/",
+  "meaning": "火",
+  "homophone": "罚呀",
+  "memory_hook": "玩火被罚，就是fire！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute cartoon boy in a red hoodie is playing with a toy lighter in his living room. He accidentally sets a piece of paper on fire and panics. His mom walks in with angry face and hands on hips. The boy looks guilty and says in Chinese: \"妈妈我错了不要罚我！\" Mom points at the burning paper and says in Chinese: \"看你怎么罚你！\" Vibrant colors, exaggerated expressions, comedic tension.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same boy and mom in the living room. The fire on the paper grows bigger. The boy suddenly has an epiphany, eyes light up. He points at the fire and says the English word: \"fire!\" Then says in Chinese: \"原来fire就是罚呀！\" He scratches his head sheepishly while mom sighs. Camera zoom in on the boy's funny expression. Vibrant colors, warm lighting, comedic timing.",
+  "negative_prompt": "scary, dark, realistic fire, injury, violence, sad, complex background, multiple characters beyond two, static camera",
+  "voiceover": {
+    "hook": "妈妈我错了不要罚我！看你怎么罚你！",
+    "main": "fire！原来fire就是罚呀！",
+    "cta": "玩火被罚，就是fire！记住了吗？"
+  },
+  "title": "🔥玩火被罚？fire就是罚呀！",
+  "description": "妈妈要罚我？原来fire=罚呀！😂 #趣味英语 #儿童英语启蒙 #谐音记忆法",
+  "tags": [
+    "趣味英语",
+    "儿童英语启蒙",
+    "谐音记忆法",
+    "单词速记",
+    "亲子教育"
+  ],
+  "duration": 10,
+  "episode_number": 25,
+  "_source_word": "fire"
+}

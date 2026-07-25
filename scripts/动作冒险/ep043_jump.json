@@ -1,0 +1,27 @@
+{
+  "word": "jump",
+  "phonetic": "/dʒʌmp/",
+  "meaning": "跳",
+  "homophone": "酱铺",
+  "memory_hook": "jump就是酱铺，一跳就进酱铺了！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy in a kitchen, holding a jar of soy sauce. He looks at the floor where a puddle of soy sauce has spilled. He slips on the puddle and falls into a big vat of sauce labeled '酱铺'. He says in Chinese: '哎呀，地上全是酱油！' The boy stands up, covered in sauce, and says in Chinese: '这下掉进酱铺里了！' Vibrant colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy covered in soy sauce, standing next to the vat labeled '酱铺'. He suddenly has a lightbulb moment, eyes widen. He says the English word: 'jump!' Then says in Chinese: '原来jump就是酱铺，一跳就进酱铺了！' He laughs and gives a thumbs up to the camera. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "static image, multiple scene changes, dark lighting, realistic style, text overlays, scary elements",
+  "voiceover": {
+    "hook": "男孩说中文：'哎呀，地上全是酱油！' 然后说中文：'这下掉进酱铺里了！'",
+    "main": "男孩说英文单词：'jump!' 然后说中文：'原来jump就是酱铺！'",
+    "cta": "男孩说中文：'一跳就进酱铺了！' 然后大笑并竖起大拇指。"
+  },
+  "title": "🍯jump=酱铺？笑到肚子疼！",
+  "description": "jump就是酱铺，一跳就掉进酱铺里啦！😂 #英语单词 #搞笑记忆 #儿童英语",
+  "tags": [
+    "英语单词",
+    "jump",
+    "搞笑记忆",
+    "儿童英语",
+    "谐音梗"
+  ],
+  "duration": 10,
+  "episode_number": 43,
+  "_source_word": "jump"
+}

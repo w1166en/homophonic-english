@@ -1,0 +1,27 @@
+{
+  "word": "shark",
+  "phonetic": "/ʃɑːrk/",
+  "meaning": "鲨鱼",
+  "homophone": "杀客",
+  "memory_hook": "鲨鱼杀客，太可怕了！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy is swimming happily in the ocean, wearing goggles. Suddenly, a large gray fin appears behind him. He turns around and sees a big shark opening its mouth. He screams in Chinese: \"救命啊！有鲨鱼！\" The shark chases him, making dramatic splashes. Vibrant underwater colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy is now safe on a beach, panting and shaking. He looks at the camera with wide eyes and says the English word: \"shark!\" Then says in Chinese: \"原来shark就是杀客！\" He makes a scared face and runs away again. Camera zoom in on his panicked expression, comedic timing.",
+  "negative_prompt": "realistic, dark, scary, low quality, distorted, extra limbs, text overlay",
+  "voiceover": {
+    "hook": "男孩：\"救命啊！有鲨鱼！\"",
+    "main": "男孩：\"shark！\" 然后说：\"原来shark就是杀客！\"",
+    "cta": "男孩：\"鲨鱼杀客，太可怕了！\""
+  },
+  "title": "🦈鲨鱼=杀客？笑到肚子疼！",
+  "description": "英文单词shark居然谐音杀客！#英语学习 #搞笑动画 #儿童教育",
+  "tags": [
+    "英语学习",
+    "搞笑动画",
+    "儿童教育",
+    "鲨鱼",
+    "单词记忆"
+  ],
+  "duration": 10,
+  "episode_number": 10,
+  "_source_word": "shark"
+}

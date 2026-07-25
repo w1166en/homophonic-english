@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>谐音英语 - 拍照生成专属动画</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh; color: #333; overflow-x: hidden;
+}
+.container { max-width: 420px; margin: 0 auto; padding: 20px 16px 30px; }
+.header { text-align: center; padding: 24px 0 16px; color: white; }
+.header h1 { font-size: 26px; font-weight: 800; text-shadow: 0 2px 8px rgba(0,0,0,.2); }
+.header p { font-size: 13px; opacity: .85; margin-top: 6px; }
+.card {
+  background: white; border-radius: 18px; padding: 20px;
+  margin-bottom: 14px; box-shadow: 0 6px 24px rgba(0,0,0,.1);
+}
+.card-title { font-size: 17px; font-weight: 700; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
+.icon { font-size: 22px; }
+
+/* API Key 设置 */
+.settings-toggle {
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  color: rgba(255,255,255,.8); font-size: 13px; cursor: pointer;
+  padding: 6px 0 14px; user-select: none;
+}
+.settings-toggle:hover { color: white; }
+.settings-toggle .arrow { transition: transform .3s; display: inline-block; }
+.settings-toggle .arrow.open { transform: rotate(180deg); }
+.settings-card {
+  display: none; background: white; border-radius: 18px; padding: 20px;
+  margin-bottom: 14px; box-shadow: 0 6px 24px rgba(0,0,0,.1);
+}
+.settings-card.active { display: block; }
+.settings-card .card-title { font-size: 16px; }
+.key-group { margin-bottom: 12px; }
+.key-group label {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 12px; font-weight: 600; color: #555; margin-bottom: 4px;
+}
+.key-group label .key-badge {
+  font-size: 10px; background: #667eea; color: white;
+  padding: 1px 6px; border-radius: 4px; font-weight: 700;
+}
+.key-group input {
+  width: 100%; padding: 10px 12px; border: 2px solid #e8e8e8;
+  border-radius: 10px; font-size: 13px; outline: none;
+  font-family: "Courier New", monospace; transition: border-color .3s;
+}
+.key-group input:focus { border-color: #667eea; }
+.key-group input::placeholder { font-family: inherit; color: #ccc; }
+.key-group .key-hint { font-size: 11px; color: #999; margin-top: 3px; }
+.key-group .key-hint a { color: #667eea; text-decoration: none; }
+.key-status {
+  display: flex; align-items: center; gap: 6px; padding: 8px 12px;
+  border-radius: 10px; font-size: 12px; font-weight: 600; margin-top: 4px;
+}
+.key-status.ok { background: #e8f5e9; color: #2e7d32; }
+.key-status.empty { background: #fff3e0; color: #e65100; }
+
+/* 步骤指示器 */
+.steps { display: flex; justify-content: center; gap: 8px; margin-bottom: 16px; }
+.step-dot {
+  width: 32px; height: 32px; border-radius: 50%; display: flex;
+  align-items: center; justify-content: center; font-size: 14px;
+  font-weight: 700; color: #999; background: #f0f0f0; transition: all .3s;
+}
+.step-dot.active { color: white; background: linear-gradient(135deg, #667eea, #764ba2); }
+.step-dot.done { color: white; background: #4caf50; }
+
+/* 照片区域 */
+.photo-area {
+  position: relative; width: 100%; aspect-ratio: 1; border-radius: 14px;
+  overflow: hidden; background: #f5f5f5; border: 3px dashed #ccc;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; transition: all .3s; margin-bottom: 14px;
+}
+.photo-area:hover { border-color: #667eea; background: #f0f0ff; }
+.photo-area.has-photo { border: 3px solid #667eea; }
+.photo-area img { width: 100%; height: 100%; object-fit: cover; }
+.photo-placeholder { text-align: center; color: #999; }
+.photo-placeholder .cam-icon { font-size: 48px; margin-bottom: 6px; }
+.photo-placeholder p { font-size: 13px; }
+#fileInput { display: none; }
+
+/* 卡通转换按钮 */
+.btn-cartoon {
+  width: 100%; padding: 12px; border: none; border-radius: 12px;
+  font-size: 15px; font-weight: 700; color: white;
+  background: linear-gradient(135deg, #f093fb, #f5576c);
+  cursor: pointer; transition: all .3s;
+  box-shadow: 0 4px 12px rgba(245,87,108,.3);
+}
+.btn-cartoon:hover { transform: translateY(-1px); }
+.btn-cartoon:disabled { opacity: .5; cursor: not-allowed; transform: none; }
+
+/* 卡通预览 */
+.cartoon-preview {
+  display: none; margin-top: 14px; text-align: center;
+}
+.cartoon-preview.active { display: block; }
+.cartoon-preview img {
+  width: 100%; max-width: 240px; border-radius: 14px;
+  border: 3px solid #f5576c; box-shadow: 0 4px 16px rgba(245,87,108,.2);
+}
+.cartoon-label { font-size: 13px; color: #f5576c; font-weight: 600; margin-top: 8px; }
+
+/* 选词区域 */
+.select-group { margin-bottom: 14px; }
+.select-group label { display: block; font-size: 13px; font-weight: 600; color: #555; margin-bottom: 5px; }
+.select-group select {
+  width: 100%; padding: 11px 14px; border: 2px solid #e8e8e8;
+  border-radius: 10px; font-size: 15px; outline: none;
+  background: white; appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23999' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 14px center;
+  transition: border-color .3s;
+}
+.select-group select:focus { border-color: #667eea; }
+.word-info {
+  display: none; background: #f8f8ff; border-radius: 10px;
+  padding: 12px; margin-top: 10px; font-size: 13px; color: #555;
+}
+.word-info.active { display: block; }
+.word-info .wi-word { font-size: 20px; font-weight: 700; color: #333; }
+.word-info .wi-phonetic { font-size: 13px; color: #888; margin-left: 6px; }
+.word-info .wi-meaning { margin-top: 4px; }
+.word-info .wi-homo { color: #f5576c; font-weight: 600; }
+
+/* 生成按钮 */
+.btn-generate {
+  width: 100%; padding: 15px; border: none; border-radius: 14px;
+  font-size: 17px; font-weight: 700; color: white;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  cursor: pointer; transition: all .3s;
+  box-shadow: 0 4px 16px rgba(102,126,234,.4);
+}
+.btn-generate:hover { transform: translateY(-2px); box-shadow: 0 6px 24px rgba(102,126,234,.5); }
+.btn-generate:disabled { opacity: .5; cursor: not-allowed; transform: none; }
+
+/* 加载遮罩 */
+.loading-overlay {
+  display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,.75); z-index: 100;
+  align-items: center; justify-content: center; flex-direction: column; color: white;
+}
+.loading-overlay.active { display: flex; }
+.spinner {
+  width: 56px; height: 56px;
+  border: 4px solid rgba(255,255,255,.3); border-top-color: white;
+  border-radius: 50%; animation: spin 1s linear infinite; margin-bottom: 18px;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.loading-text { font-size: 17px; font-weight: 600; margin-bottom: 6px; }
+.loading-sub { font-size: 13px; opacity: .7; }
+.progress-bar {
+  width: 200px; height: 5px; background: rgba(255,255,255,.2);
+  border-radius: 3px; margin-top: 14px; overflow: hidden;
+}
+.progress-fill { height: 100%; background: white; border-radius: 3px; width: 0%; transition: width .5s; }
+
+/* 结果 */
+.result-section { display: none; }
+.result-section.active { display: block; }
+.video-wrapper {
+  position: relative; border-radius: 14px; overflow: hidden;
+  background: #000; aspect-ratio: 9/16; max-height: 480px; margin: 0 auto;
+}
+.video-wrapper video { width: 100%; height: 100%; object-fit: contain; }
+.result-word {
+  text-align: center; margin-top: 12px; font-size: 15px;
+}
+.result-word .rw-en { font-size: 22px; font-weight: 700; color: #667eea; }
+.result-word .rw-cn { color: #666; margin-left: 6px; }
+.result-word .rw-hook { display: block; font-size: 13px; color: #f5576c; font-weight: 600; margin-top: 4px; }
+.btn-download {
+  display: block; width: 100%; padding: 13px; margin-top: 12px;
+  border: none; border-radius: 12px; font-size: 15px; font-weight: 600;
+  color: #667eea; background: #f0f0ff; cursor: pointer;
+  text-align: center; text-decoration: none;
+}
+.btn-download:hover { background: #e0e0ff; }
+.btn-again {
+  display: block; width: 100%; padding: 13px; margin-top: 8px;
+  border: 2px solid #667eea; border-radius: 12px; font-size: 15px;
+  font-weight: 600; color: #667eea; background: white; cursor: pointer;
+}
+
+/* 网盘区域（简洁一行） */
+.drive-bar {
+  background: linear-gradient(135deg, #ff6b6b, #ffa502);
+  border-radius: 14px; padding: 14px 18px; margin-bottom: 14px;
+  display: flex; align-items: center; justify-content: space-between;
+  box-shadow: 0 4px 16px rgba(255,107,107,.2);
+}
+.drive-bar .drive-text { color: white; font-size: 14px; font-weight: 600; }
+.drive-bar .drive-link {
+  display: inline-block; padding: 8px 16px; background: white;
+  color: #ff6b6b; border-radius: 10px; font-size: 13px; font-weight: 700;
+  text-decoration: none; white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0,0,0,.1);
+}
+
+/* API免费说明 */
+.api-card {
+  background: rgba(255,255,255,.12); border-radius: 14px;
+  padding: 16px; color: rgba(255,255,255,.85); font-size: 12px;
+  line-height: 1.7;
+}
+.api-card .api-title { font-size: 14px; font-weight: 700; color: white; margin-bottom: 8px; }
+.api-card a { color: #ffd93d; text-decoration: none; }
+
+/* 错误提示 */
+.error-toast {
+  display: none; position: fixed; top: 20px; left: 50%;
+  transform: translateX(-50%); background: #ff4757; color: white;
+  padding: 12px 24px; border-radius: 12px; font-size: 14px; z-index: 200;
+  box-shadow: 0 4px 16px rgba(255,71,87,.4);
+}
+.error-toast.active { display: block; animation: fadeInOut 3s ease; }
+@keyframes fadeInOut {
+  0% { opacity:0; transform:translateX(-50%) translateY(-20px); }
+  10% { opacity:1; transform:translateX(-50%) translateY(0); }
+  80% { opacity:1; }
+  100% { opacity:0; }
+}
+.footer { text-align: center; padding: 16px; color: rgba(255,255,255,.5); font-size: 11px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>谐音英语动画工坊</h1>
+    <p>拍照 → 变卡通 → 选单词 → AI生成专属教学动画</p>
+  </div>
+
+  <!-- API Key 设置入口 -->
+  <div class="settings-toggle" onclick="toggleSettings()">
+    <span>🔑 API Key 设置</span>
+    <span class="arrow" id="settingsArrow">▼</span>
+  </div>
+
+  <div class="settings-card" id="settingsCard">
+    <div class="card-title"><span class="icon">🔑</span> 填入你的 API Key</div>
+    <div class="key-group">
+      <label><span class="key-badge">1</span> 阿里云百炼（卡通化）</label>
+      <input type="text" id="keyDashscope" placeholder="sk-xxxxxxxxxxxxxxxx" oninput="updateKeyStatus()">
+      <div class="key-hint">用于照片卡通化 · <a href="https://bailian.console.aliyun.com/" target="_blank">免费注册获取</a></div>
+    </div>
+    <div class="key-group">
+      <label><span class="key-badge">2</span> DeepSeek（脚本创作）</label>
+      <input type="text" id="keyDeepseek" placeholder="sk-xxxxxxxxxxxxxxxx" oninput="updateKeyStatus()">
+      <div class="key-hint">用于 AI 写脚本 · <a href="https://platform.deepseek.com/" target="_blank">注册即送额度</a></div>
+    </div>
+    <div class="key-group">
+      <label><span class="key-badge">3</span> Agnes AI（视频生成）</label>
+      <input type="text" id="keyAgnes" placeholder="sk-xxxxxxxxxxxxxxxx" oninput="updateKeyStatus()">
+      <div class="key-hint">用于 AI 生成视频 · <a href="https://agnes-ai.com/" target="_blank">免费无限生成</a></div>
+    </div>
+    <div class="key-status ok" id="keyStatus">✅ 当前使用服务器默认 Key，也可填入自己的 Key</div>
+  </div>
+
+  <!-- 步骤指示 -->
+  <div class="steps">
+    <div class="step-dot active" id="step1">1</div>
+    <div class="step-dot" id="step2">2</div>
+    <div class="step-dot" id="step3">3</div>
+  </div>
+
+  <!-- Step 1: 上传照片 + 卡通化 -->
+  <div id="section1">
+    <div class="card">
+      <div class="card-title"><span class="icon">📸</span> 上传照片，变卡通形象</div>
+      <div class="photo-area" id="photoArea" onclick="document.getElementById('fileInput').click()">
+        <div class="photo-placeholder" id="placeholder">
+          <div class="cam-icon">📷</div>
+          <p>点击拍照或选择照片</p>
+          <p style="font-size:11px;color:#bbb;margin-top:2px">支持 JPG / PNG</p>
+        </div>
+        <img id="preview" style="display:none">
+      </div>
+      <input type="file" id="fileInput" accept="image/*" capture="user" onchange="handlePhoto(this)">
+      <button class="btn-cartoon" id="btnCartoon" onclick="convertCartoon()" disabled>
+        ✨ 一键变卡通
+      </button>
+      <div class="cartoon-preview" id="cartoonPreview">
+        <img id="cartoonImg">
+        <div class="cartoon-label">卡通形象生成完成！</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Step 2: 选词 -->
+  <div id="section2" style="display:none">
+    <div class="card">
+      <div class="card-title"><span class="icon">📚</span> 选择要学的单词</div>
+      <div class="select-group">
+        <label>选择分类</label>
+        <select id="categorySelect" onchange="onCategoryChange()">
+          <option value="">-- 请选择分类 --</option>
+        </select>
+      </div>
+      <div class="select-group">
+        <label>选择单词</label>
+        <select id="wordSelect" onchange="onWordChange()" disabled>
+          <option value="">-- 先选择分类 --</option>
+        </select>
+      </div>
+      <div class="word-info" id="wordInfo">
+        <span class="wi-word" id="wiWord"></span>
+        <span class="wi-phonetic" id="wiPhonetic"></span>
+        <div class="wi-meaning">含义：<span id="wiMeaning"></span></div>
+        <div class="wi-meaning">谐音：<span class="wi-homo" id="wiHomo"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Step 3: 生成视频 -->
+  <div id="section3" style="display:none">
+    <div class="card">
+      <div class="card-title"><span class="icon">🎬</span> 生成专属动画</div>
+      <p style="font-size:13px;color:#666;margin-bottom:14px;line-height:1.6">
+        AI 将根据你的卡通形象和选的单词，自动生成一段10秒的谐音英语教学动画。大约需要3-5分钟。
+      </p>
+      <button class="btn-generate" id="btnGenerate" onclick="generateVideo()">
+        🎬 生成我的动画
+      </button>
+    </div>
+  </div>
+
+  <!-- 结果展示 -->
+  <div id="resultSection" class="result-section">
+    <div class="card">
+      <div class="card-title"><span class="icon">🎉</span> 你的专属动画</div>
+      <div class="video-wrapper">
+        <video id="resultVideo" controls playsinline autoplay loop></video>
+      </div>
+      <div class="result-word">
+        <span class="rw-en" id="resWord"></span>
+        <span class="rw-cn" id="resMeaning"></span>
+        <span class="rw-hook" id="resHook"></span>
+      </div>
+      <a class="btn-download" id="btnDownload" download="my_english_animation.mp4">保存视频到手机</a>
+      <button class="btn-again" onclick="resetApp()">再来一个</button>
+    </div>
+  </div>
+
+  <!-- 网盘领取（简洁一行） -->
+  <div class="drive-bar">
+    <span class="drive-text">100部儿童英语动画电影免费领取</span>
+    <a class="drive-link" href="https://yun.139.com/shareweb/#/w/i/2w2KR6L98Chus" target="_blank">立即领取</a>
+  </div>
+
+  <!-- API免费说明 -->
+  <div class="api-card">
+    <div class="api-title">API 免费使用说明</div>
+    本应用所有 AI 能力均可免费接入：<br>
+    · <b>卡通化</b>：阿里云百炼 wanx2.1-imageedit（新用户有免费额度）<br>
+    · <b>视频生成</b>：Agnes AI agnes-video-v2.0（免费无限生成）<br>
+    · <b>脚本创作</b>：DeepSeek API（注册即送额度）<br>
+    注册各平台账号即可获取 API Key，零成本搭建自己的谐音英语工坊。
+  </div>
+
+  <div class="footer">谐音英语 · AI驱动 · 让学英语变得超好玩</div>
+</div>
+
+<!-- 加载遮罩 -->
+<div class="loading-overlay" id="loadingOverlay">
+  <div class="spinner"></div>
+  <div class="loading-text" id="loadingText">AI 正在施展魔法...</div>
+  <div class="loading-sub" id="loadingSub">大约需要 2-3 分钟</div>
+  <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+</div>
+
+<div class="error-toast" id="errorToast"></div>
+
+<script>
+let selectedFile = null;
+let cartoonUid = null;
+let wordsData = {};
+
+// ── API Key 设置 ──
+function toggleSettings() {
+  const card = document.getElementById('settingsCard');
+  const arrow = document.getElementById('settingsArrow');
+  card.classList.toggle('active');
+  arrow.classList.toggle('open');
+}
+function getKeys() {
+  return {
+    dashscope: document.getElementById('keyDashscope').value.trim(),
+    deepseek: document.getElementById('keyDeepseek').value.trim(),
+    agnes: document.getElementById('keyAgnes').value.trim(),
+  };
+}
+function updateKeyStatus() {
+  const keys = getKeys();
+  const el = document.getElementById('keyStatus');
+  const filled = [keys.dashscope, keys.deepseek, keys.agnes].filter(Boolean).length;
+  if (filled === 3) {
+    el.className = 'key-status ok';
+    el.textContent = '✅ 已填入全部 3 个 API Key，将使用你的 Key';
+  } else if (filled > 0) {
+    el.className = 'key-status empty';
+    el.textContent = '⚠️ 已填入 ' + filled + '/3 个 Key，未填的使用服务器默认值';
+  } else {
+    el.className = 'key-status ok';
+    el.textContent = '✅ 当前使用服务器默认 Key，也可填入自己的 Key';
+  }
+}
+
+// ── 照片处理 ──
+function handlePhoto(input) {
+  const file = input.files[0];
+  if (!file) return;
+  selectedFile = file;
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    document.getElementById('preview').src = e.target.result;
+    document.getElementById('preview').style.display = 'block';
+    document.getElementById('placeholder').style.display = 'none';
+    document.getElementById('photoArea').classList.add('has-photo');
+    document.getElementById('btnCartoon').disabled = false;
+    // 重置卡通预览
+    document.getElementById('cartoonPreview').classList.remove('active');
+    cartoonUid = null;
+  };
+  reader.readAsDataURL(file);
+}
+
+// ── 卡通化 ──
+async function convertCartoon() {
+  if (!selectedFile) { showError('请先选择照片'); return; }
+
+  showLoading('正在变卡通...', 'AI 处理中，约10-30秒');
+  setProgress(10);
+
+  const form = new FormData();
+  form.append('photo', selectedFile);
+  const keys = getKeys();
+  if (keys.dashscope) form.append('dashscope_key', keys.dashscope);
+
+  try {
+    const resp = await fetch('/cartoon', { method: 'POST', body: form });
+    const data = await resp.json();
+    hideLoading();
+
+    if (data.success) {
+      cartoonUid = data.uid;
+      document.getElementById('cartoonImg').src = data.cartoon_b64;
+      document.getElementById('cartoonPreview').classList.add('active');
+      document.getElementById('btnCartoon').textContent = '✅ 卡通形象已生成';
+
+      // 进入 Step 2
+      goToStep(2);
+      loadWords();
+    } else {
+      showError(data.error || '卡通化失败');
+    }
+  } catch (err) {
+    hideLoading();
+    showError('网络错误: ' + err.message);
+  }
+}
+
+// ── 加载单词库 ──
+async function loadWords() {
+  try {
+    const resp = await fetch('/words');
+    const data = await resp.json();
+    wordsData = data.categories || {};
+
+    const catSelect = document.getElementById('categorySelect');
+    catSelect.innerHTML = '<option value="">-- 请选择分类 --</option>';
+    for (const cat of Object.keys(wordsData).sort()) {
+      const opt = document.createElement('option');
+      opt.value = cat;
+      opt.textContent = cat + ' (' + wordsData[cat].length + '个)';
+      catSelect.appendChild(opt);
+    }
+  } catch (err) {
+    showError('加载单词库失败');
+  }
+}
+
+function onCategoryChange() {
+  const cat = document.getElementById('categorySelect').value;
+  const wordSelect = document.getElementById('wordSelect');
+  wordSelect.innerHTML = '<option value="">-- 请选择单词 --</option>';
+  document.getElementById('wordInfo').classList.remove('active');
+
+  if (!cat || !wordsData[cat]) {
+    wordSelect.disabled = true;
+    return;
+  }
+
+  wordSelect.disabled = false;
+  for (const w of wordsData[cat]) {
+    const opt = document.createElement('option');
+    opt.value = w.word;
+    opt.textContent = w.word + ' - ' + w.meaning + '（谐音：' + w.homophone + '）';
+    wordSelect.appendChild(opt);
+  }
+}
+
+function onWordChange() {
+  const cat = document.getElementById('categorySelect').value;
+  const word = document.getElementById('wordSelect').value;
+  if (!cat || !word) {
+    document.getElementById('wordInfo').classList.remove('active');
+    return;
+  }
+
+  const entry = wordsData[cat].find(w => w.word === word);
+  if (!entry) return;
+
+  document.getElementById('wiWord').textContent = entry.word;
+  document.getElementById('wiPhonetic').textContent = entry.phonetic;
+  document.getElementById('wiMeaning').textContent = entry.meaning;
+  document.getElementById('wiHomo').textContent = entry.homophone;
+  document.getElementById('wordInfo').classList.add('active');
+
+  // 进入 Step 3
+  goToStep(3);
+}
+
+// ── 生成视频 ──
+async function generateVideo() {
+  const word = document.getElementById('wordSelect').value;
+  if (!word) { showError('请先选择一个单词'); return; }
+  if (!cartoonUid) { showError('请先上传照片并卡通化'); return; }
+
+  showLoading('正在生成动画...', '脚本创作 + 两段视频生成 + 拼接，约3-5分钟');
+  setProgress(5);
+
+  // 模拟进度
+  let prog = 5;
+  const timer = setInterval(() => {
+    prog = Math.min(prog + 1, 85);
+    setProgress(prog);
+  }, 3000);
+
+  try {
+    const resp = await fetch('/generate', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        word: word,
+        uid: cartoonUid,
+        dashscope_key: getKeys().dashscope,
+        deepseek_key: getKeys().deepseek,
+        agnes_key: getKeys().agnes,
+      }),
+    });
+    const data = await resp.json();
+    clearInterval(timer);
+    setProgress(100);
+    hideLoading();
+
+    if (data.success) {
+      showResult(data);
+    } else {
+      showError(data.error || '生成失败，请重试');
+    }
+  } catch (err) {
+    clearInterval(timer);
+    hideLoading();
+    showError('网络错误: ' + err.message);
+  }
+}
+
+function showResult(data) {
+  document.getElementById('section1').style.display = 'none';
+  document.getElementById('section2').style.display = 'none';
+  document.getElementById('section3').style.display = 'none';
+  document.querySelector('.steps').style.display = 'none';
+
+  document.getElementById('resultSection').classList.add('active');
+  document.getElementById('resultVideo').src = data.video_url;
+  document.getElementById('btnDownload').href = data.video_url;
+  document.getElementById('resWord').textContent = data.word;
+  document.getElementById('resMeaning').textContent = data.meaning;
+  document.getElementById('resHook').textContent = data.homophone ? '谐音：' + data.homophone : (data.title || '');
+
+  document.getElementById('resultSection').scrollIntoView({ behavior: 'smooth' });
+}
+
+// ── 步骤导航 ──
+function goToStep(step) {
+  // 更新步骤指示器
+  for (let i = 1; i <= 3; i++) {
+    const dot = document.getElementById('step' + i);
+    dot.classList.remove('active', 'done');
+    if (i < step) { dot.classList.add('done'); dot.textContent = '✓'; }
+    else if (i === step) { dot.classList.add('active'); }
+  }
+
+  if (step === 2) {
+    document.getElementById('section2').style.display = 'block';
+    document.getElementById('section2').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+  if (step === 3) {
+    document.getElementById('section3').style.display = 'block';
+    document.getElementById('section3').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+}
+
+// ── 重置 ──
+function resetApp() {
+  selectedFile = null;
+  cartoonUid = null;
+  wordsData = {};
+
+  document.getElementById('section1').style.display = 'block';
+  document.getElementById('section2').style.display = 'none';
+  document.getElementById('section3').style.display = 'none';
+  document.getElementById('resultSection').classList.remove('active');
+  document.querySelector('.steps').style.display = 'flex';
+
+  document.getElementById('preview').style.display = 'none';
+  document.getElementById('placeholder').style.display = 'block';
+  document.getElementById('photoArea').classList.remove('has-photo');
+  document.getElementById('btnCartoon').disabled = true;
+  document.getElementById('btnCartoon').textContent = '✨ 一键变卡通';
+  document.getElementById('cartoonPreview').classList.remove('active');
+  document.getElementById('fileInput').value = '';
+
+  for (let i = 1; i <= 3; i++) {
+    const dot = document.getElementById('step' + i);
+    dot.classList.remove('active', 'done');
+    dot.textContent = i;
+  }
+  document.getElementById('step1').classList.add('active');
+
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// ── 工具函数 ──
+function showLoading(text, sub) {
+  document.getElementById('loadingText').textContent = text || 'AI 正在施展魔法...';
+  document.getElementById('loadingSub').textContent = sub || '大约需要 2-3 分钟';
+  document.getElementById('loadingOverlay').classList.add('active');
+}
+function hideLoading() {
+  document.getElementById('loadingOverlay').classList.remove('active');
+  document.getElementById('progressFill').style.width = '0%';
+}
+function setProgress(pct) {
+  document.getElementById('progressFill').style.width = pct + '%';
+}
+function showError(msg) {
+  const toast = document.getElementById('errorToast');
+  toast.textContent = msg;
+  toast.classList.remove('active');
+  void toast.offsetWidth;
+  toast.classList.add('active');
+  setTimeout(() => toast.classList.remove('active'), 3000);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "word": "hero",
+  "phonetic": "/ˈhɪərəʊ/",
+  "meaning": "英雄",
+  "homophone": "嘿肉",
+  "memory_hook": "英雄出场，大喊嘿肉！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A little boy wearing a red cape pretends to be a superhero in his living room. He jumps onto a sofa and strikes a pose, but his mom walks in holding a plate of meatballs. The boy says in Chinese: \"妈妈你看我帅不帅！我是超级英雄！\" The mom laughs and says in Chinese: \"先别耍帅了，过来吃肉！\" The boy pouts and says in Chinese: \"嘿肉！我才不要嘿肉！\"",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little boy in the living room, still wearing his red cape. He suddenly has a lightbulb moment, eyes wide open, and points at the meatballs. He says the English word: \"hero!\" Then says in Chinese: \"原来英雄就是嘿肉！\" He laughs, grabs a meatball, and gives a thumbs up to the camera. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "ugly, blurry, dark, scary, deformed characters, low resolution, text overlay, realistic style, horror elements",
+  "voiceover": {
+    "hook": "小男孩：\"妈妈你看我帅不帅！我是超级英雄！\" 妈妈：\"先别耍帅了，过来吃肉！\" 小男孩：\"嘿肉！我才不要嘿肉！\"",
+    "main": "小男孩突然瞪大眼睛，指着肉丸说：\"hero！\" 然后笑着说：\"原来英雄就是嘿肉！\"",
+    "cta": "小男孩边吃边竖起大拇指：\"哈哈，吃嘿肉，当英雄！你也来试试！\""
+  },
+  "title": "🤣英雄=嘿肉？笑疯了！",
+  "description": "小朋友学单词hero，谐音嘿肉太魔性了！英雄和吃肉也能联动？#英语启蒙 #趣味英语",
+  "tags": [
+    "英语启蒙",
+    "趣味英语",
+    "儿童动画",
+    "谐音梗",
+    "搞笑教学"
+  ],
+  "duration": 10,
+  "episode_number": 13,
+  "_source_word": "hero"
+}

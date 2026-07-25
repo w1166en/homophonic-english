@@ -1,0 +1,27 @@
+{
+  "word": "pest",
+  "phonetic": "/pest/",
+  "meaning": "害虫",
+  "homophone": "拍死它",
+  "memory_hook": "害虫来了，拍死它！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A little boy is sitting in his garden, happily eating a cookie. Suddenly a big green bug lands on his knee. He jumps up, scared, and shouts in Chinese: \"啊！虫子！快跑！\" His mom runs over with a fly swatter and says in Chinese: \"别怕，看妈妈拍死它！\" The boy watches nervously. Vibrant colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little boy and mom in the garden. Mom smacks the bug with the swatter, and it flies away. The boy's eyes light up. He says the English word: \"pest!\" Then says in Chinese: \"害虫就是拍死它！\" He laughs and gives a thumbs up to the camera. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "No text on screen, no static scenes, no scary or violent content, no blurry images.",
+  "voiceover": {
+    "hook": "妈妈：别怕，看妈妈拍死它！",
+    "main": "男孩：pest！原来害虫就是拍死它！",
+    "cta": "男孩：拍死害虫，记住啦！"
+  },
+  "title": "🐛害虫就是拍死它！",
+  "description": "用谐音记单词pest，一秒就记住！#英语启蒙 #趣味英语",
+  "tags": [
+    "英语启蒙",
+    "趣味英语",
+    "单词记忆",
+    "儿童动画",
+    "pest"
+  ],
+  "duration": 10,
+  "episode_number": 2,
+  "_source_word": "pest"
+}

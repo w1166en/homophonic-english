@@ -1,0 +1,27 @@
+{
+  "word": "thief",
+  "phonetic": "/θiːf/",
+  "meaning": "小偷",
+  "homophone": "惜夫",
+  "memory_hook": "惜夫惜夫，小偷来了要珍惜丈夫！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy is walking down a sunny street with his dad. Suddenly a sneaky masked character runs past and snatches the dad's wallet. The dad gasps and shouts in Chinese: '啊！我的钱包被抢了！' The boy looks shocked and says in Chinese: '爸爸别急，那个小偷太坏了！' Vibrant colors, exaggerated expressions, fast action.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy and dad on the street. The boy suddenly has a lightbulb moment, eyes widen with realization. He says the English word: 'thief!' Then says in Chinese: 'thief就是惜夫，小偷来了要珍惜丈夫！' He hugs his dad tightly. The dad looks confused but happy. Camera zoom in on the boy's smiling face, comedic timing, warm colors.",
+  "negative_prompt": "No scary elements, no real violence, no static characters, no text overlays, no multiple scenes",
+  "voiceover": {
+    "hook": "爸爸：啊！我的钱包被抢了！男孩：爸爸别急，那个小偷太坏了！",
+    "main": "男孩：thief！thief就是惜夫！",
+    "cta": "男孩：小偷来了要珍惜丈夫！"
+  },
+  "title": "😱小偷来了！惜夫惜夫！",
+  "description": "孩子秒记thief！谐音记忆法超有趣！#英语启蒙 #趣味记单词 #亲子英语",
+  "tags": [
+    "英语启蒙",
+    "趣味记单词",
+    "亲子英语",
+    "少儿英语",
+    "单词记忆"
+  ],
+  "duration": 10,
+  "episode_number": 23,
+  "_source_word": "thief"
+}

@@ -1,0 +1,27 @@
+{
+  "word": "police",
+  "phonetic": "/pəˈliːs/",
+  "meaning": "警察",
+  "homophone": "怕你死",
+  "memory_hook": "警察来了，怕你死！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy is playing soccer in a park. Suddenly he sees a policeman walking towards him. The boy gets scared, hides behind a tree, and whispers to himself in Chinese: \"哎呀，警察来了，我怕他！\" The policeman looks around, smiling. Vibrant colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy peeking from behind the tree, eyes wide with fear. He suddenly has a lightbulb moment, points at the policeman and says the English word: \"police!\" Then says in Chinese: \"原来police就是怕你死！\" He laughs nervously and runs away. Camera zoom in, comedic timing.",
+  "negative_prompt": "No text, no static scenes, no multiple scene changes, no realistic style, no scary elements.",
+  "voiceover": {
+    "hook": "男孩说中文：\"哎呀，警察来了，我怕他！\"",
+    "main": "男孩说英文单词：\"police!\" 然后说中文：\"原来police就是怕你死！\"",
+    "cta": "男孩说中文：\"警察就是怕你死，记住了！\""
+  },
+  "title": "🚔警察来了！怕你死？",
+  "description": "搞笑谐音记单词：police=怕你死！跟孩子一起笑学英语 #英语启蒙 #搞笑谐音",
+  "tags": [
+    "英语单词",
+    "谐音记忆",
+    "儿童英语",
+    "警察",
+    "搞笑学习"
+  ],
+  "duration": 10,
+  "episode_number": 24,
+  "_source_word": "police"
+}

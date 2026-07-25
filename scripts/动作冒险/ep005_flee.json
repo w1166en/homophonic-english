@@ -1,0 +1,27 @@
+{
+  "word": "flee",
+  "phonetic": "/fliː/",
+  "meaning": "逃跑",
+  "homophone": "飞离",
+  "memory_hook": "飞离现场，就是逃跑！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy is eating a huge piece of cake in a kitchen. His mom enters and says in Chinese: '儿子，作业写完了吗？' The boy freezes, looks at the cake, then at the mom. He panics and says in Chinese: '哎呀，妈妈来了！' He looks around nervously, then suddenly spreads his arms like wings and says in Chinese: '我要飞离这里！' Vibrant colors, exaggerated expressions, comedic timing.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy in the kitchen, arms still spread like wings. He has a lightbulb moment, eyes widen. He says the English word: 'flee!' Then says in Chinese: '原来飞离就是flee，逃跑的意思！' He laughs and runs out of the kitchen, mom shaking her head. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "static scene, dark lighting, realistic style, scary expressions, multiple scenes",
+  "voiceover": {
+    "hook": "妈妈：儿子，作业写完了吗？男孩：哎呀，妈妈来了！我要飞离这里！",
+    "main": "男孩：flee！原来飞离就是逃跑！",
+    "cta": "男孩：飞离现场，就是逃跑，记住了！"
+  },
+  "title": "🍰逃跑用英语怎么说？笑死！",
+  "description": "一个蛋糕引发的逃跑计划！flee=飞离，秒记单词！ #英语 #搞笑 #学习",
+  "tags": [
+    "英语学习",
+    "儿童教育",
+    "搞笑短视频",
+    "单词记忆",
+    "flee"
+  ],
+  "duration": 10,
+  "episode_number": 5,
+  "_source_word": "flee"
+}

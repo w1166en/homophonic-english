@@ -1,0 +1,27 @@
+{
+  "word": "rocket",
+  "phonetic": "/ˈrɒkɪt/",
+  "meaning": "火箭",
+  "homophone": "若可特",
+  "memory_hook": "若可特就是火箭，嗖一下上天！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute boy in a spacesuit helmet stands in a backyard, holding a toy rocket. He looks at it sadly and says in Chinese: \"妈妈，我的火箭飞不起来！\" His mom walks over, pats his head and says in Chinese: \"那你给它取个名字，叫'若可特'试试？\" The boy scratches his head, confused. Bright colors, warm lighting.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same boy in spacesuit helmet, still holding the toy rocket. Suddenly his eyes light up with a big grin. He points at the rocket and says the English word: \"rocket!\" Then he shouts in Chinese: \"原来若可特就是火箭！\" The rocket suddenly shoots up into the sky with a puff of smoke. Boy jumps and cheers, camera follows rocket zooming up. Vibrant colors, comedic timing.",
+  "negative_prompt": "ugly, deformed, blurry, low quality, static, dark, scary, realistic human faces, text overlay",
+  "voiceover": {
+    "hook": "妈妈，我的火箭飞不起来！那你给它取个名字，叫'若可特'试试？",
+    "main": "rocket！原来若可特就是火箭！",
+    "cta": "嗖一下上天啦！记住若可特就是火箭哦！"
+  },
+  "title": "🚀 火箭=若可特？笑到飞起！",
+  "description": "搞笑英语谐音记忆法，火箭就是若可特！ #英语启蒙 #趣味英语 #谐音梗",
+  "tags": [
+    "英语启蒙",
+    "趣味英语",
+    "谐音梗",
+    "火箭",
+    "儿童动画"
+  ],
+  "duration": 10,
+  "episode_number": 14,
+  "_source_word": "rocket"
+}

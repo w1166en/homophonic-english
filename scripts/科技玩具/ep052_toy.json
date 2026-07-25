@@ -1,0 +1,27 @@
+{
+  "word": "toy",
+  "phonetic": "/tɔɪ/",
+  "meaning": "玩具",
+  "homophone": "偷爱",
+  "memory_hook": "偷偷爱着玩具，就是toy！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute little girl is playing in her messy bedroom, surrounded by stuffed animals and blocks. She hugs a teddy bear tightly, then looks at a toy car. Her mom walks in and says in Chinese: \"宝贝别玩了，快收拾！\" The girl hides the toy car behind her back and whispers in Chinese: \"我才不呢，我偷偷爱着它！\" Warm colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little girl in the messy bedroom, holding the toy car close to her chest with a cheeky grin. She suddenly has a lightbulb moment, eyes sparkle. She says the English word: \"toy!\" Then says in Chinese: \"偷偷爱着它，就是toy！\" She giggles and waves the toy car at the camera. Camera zoom in, vibrant colors, playful lighting.",
+  "negative_prompt": "No scary elements, no dark colors, no adult themes, no realistic humans, no static scenes, no text overlays, no multiple scene changes.",
+  "voiceover": {
+    "hook": "女孩说中文：\"我才不呢，我偷偷爱着它！\"",
+    "main": "女孩说英文：\"toy!\" 然后说中文：\"偷偷爱着它，就是toy！\"",
+    "cta": "女孩说中文：\"你的玩具也是偷偷爱的吗？\""
+  },
+  "title": "🧸偷偷爱着它？原来就是toy！",
+  "description": "偷偷爱着玩具，就是toy！一秒记住单词 #英语启蒙 #搞笑学英语 #儿童动画",
+  "tags": [
+    "英语启蒙",
+    "搞笑学英语",
+    "儿童动画",
+    "单词记忆",
+    "亲子教育"
+  ],
+  "duration": 10,
+  "episode_number": 52,
+  "_source_word": "toy"
+}

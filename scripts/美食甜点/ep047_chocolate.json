@@ -1,0 +1,27 @@
+{
+  "word": "chocolate",
+  "phonetic": "/ˈtʃɒklət/",
+  "meaning": "巧克力",
+  "homophone": "吵客来它",
+  "memory_hook": "吵客来了，快拿巧克力哄他！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy is sitting on a sofa, happily eating a chocolate bar. Suddenly his little sister runs in and starts crying loudly. The boy covers his ears and says in Chinese: '哎呀妹妹好吵啊！' The sister keeps shouting and stomping her feet. The boy looks annoyed and says in Chinese: '吵客来了！真是受不了！' Warm colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy sitting on the sofa, holding up a chocolate bar. He suddenly has a lightbulb moment, eyes widen with excitement. He says the English word: 'chocolate!' Then says in Chinese: '吵客来它——原来巧克力就是吵客来它！' He breaks off a piece and gives it to his sister, who stops crying and smiles. Both laugh. Camera zoom in, comedic timing.",
+  "negative_prompt": "No text on screen, no static images, no realistic style, no scary elements, no multiple scene changes.",
+  "voiceover": {
+    "hook": "妹妹：哇哇哇！哥哥：哎呀吵客来了！",
+    "main": "哥哥：chocolate！吵客来它！",
+    "cta": "哥哥：原来巧克力就是吵客来它！记住了！"
+  },
+  "title": "🍫吵客来它？巧克力笑疯了！",
+  "description": "chocolate谐音吵客来它，哄娃神器秒记单词！#英语启蒙 #趣味记单词",
+  "tags": [
+    "英语启蒙",
+    "趣味记单词",
+    "巧克力",
+    "儿童英语",
+    "亲子教育"
+  ],
+  "duration": 10,
+  "episode_number": 47,
+  "_source_word": "chocolate"
+}

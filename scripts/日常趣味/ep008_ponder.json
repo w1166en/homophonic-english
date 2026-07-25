@@ -1,0 +1,27 @@
+{
+  "word": "ponder",
+  "phonetic": "/ˈpɒndər/",
+  "meaning": "沉思",
+  "homophone": "胖的",
+  "memory_hook": "胖的，胖的，坐着沉思不运动",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A chubby cartoon boy sits on a sofa, staring at a huge bowl of chips on the coffee table. He rubs his belly and sighs. His mom walks in and says in Chinese: \"儿子，你又在想什么？\" The boy says in Chinese: \"我在想，这袋薯片要不要吃完...\" He looks down at his round belly, frowns, and says in Chinese: \"我太胖了！\" Vibrant colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same chubby cartoon boy on the sofa, still staring at the chips. He suddenly has a lightbulb moment, eyes widen, and he slaps his forehead. He says the English word: \"ponder!\" Then says in Chinese: \"胖的...ponder就是胖的沉思！\" He laughs, grabs the chip bowl and hugs it, saying in Chinese: \"胖的才要好好ponder啊！\" Camera zoom in on his happy face, comedic timing.",
+  "negative_prompt": "no text overlays, no static frames, no multiple scene switches, no scary elements, no realistic human faces",
+  "voiceover": {
+    "hook": "妈妈：儿子，你又在想什么？男孩：我在想，这袋薯片要不要吃完...我太胖了！",
+    "main": "男孩：ponder！胖的...ponder就是胖的沉思！",
+    "cta": "男孩：胖的才要好好ponder啊！"
+  },
+  "title": "🍟胖的沉思！ponder笑死",
+  "description": "胖的=ponder？沉思就是胖的想太多！ #英语启蒙 #搞笑学单词 #儿童英语",
+  "tags": [
+    "英语单词",
+    "儿童英语",
+    "搞笑教学",
+    "胖的",
+    "ponder"
+  ],
+  "duration": 10,
+  "episode_number": 8,
+  "_source_word": "ponder"
+}

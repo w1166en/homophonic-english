@@ -1,0 +1,27 @@
+{
+  "word": "galaxy",
+  "phonetic": "/ˈɡæləksi/",
+  "meaning": "银河",
+  "homophone": "嘎啦嘻",
+  "memory_hook": "嘎啦一声笑，银河真搞笑！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy stands in a backyard at night, looking up at the starry sky. He points up and says in Chinese: '哇好多星星啊！' Suddenly a star falls and lands near him with a funny 'gala' sound. He picks it up and says in Chinese: '嘎啦一声，嘻嘻真好玩！' Vibrant night colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy in the backyard, holding the fallen star. His eyes widen with a lightbulb moment. He says the English word: 'galaxy!' Then says in Chinese: '原来galaxy就是嘎啦嘻！' He laughs and points up at the Milky Way. Camera zoom out to show the galaxy swirling. Comedic timing, vibrant colors.",
+  "negative_prompt": "no text, no static frames, no multiple scenes, no realistic style, no scary elements",
+  "voiceover": {
+    "hook": "哇好多星星啊！嘎啦一声，嘻嘻真好玩！",
+    "main": "galaxy！原来galaxy就是嘎啦嘻！",
+    "cta": "记住啦，嘎啦嘻就是银河！"
+  },
+  "title": "🌌嘎啦嘻就是银河！笑死",
+  "description": "学单词galaxy，谐音嘎啦嘻，记住银河！ #英语启蒙 #搞笑记忆",
+  "tags": [
+    "galaxy",
+    "英语单词",
+    "谐音记忆",
+    "儿童动画",
+    "搞笑学习"
+  ],
+  "duration": 10,
+  "episode_number": 37,
+  "_source_word": "galaxy"
+}

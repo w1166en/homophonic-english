@@ -1,0 +1,27 @@
+{
+  "word": "pest",
+  "phonetic": "/pest/",
+  "meaning": "害虫",
+  "homophone": "拍死它",
+  "memory_hook": "害虫来了，拍死它！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A little girl is sitting in a cozy kitchen, eating a cookie. Suddenly a fly buzzes around her head. She waves her hand and says in Chinese: \"哎呀，好讨厌的虫子！\" The fly lands on the table. She picks up a fly swatter and says in Chinese: \"看我不拍死它！\" Exaggerated expressions, bright colors.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little girl in the kitchen, holding the fly swatter. She pauses, has a lightbulb moment, eyes wide. She says the English word: \"pest!\" Then says in Chinese: \"原来pest就是拍死它！害虫就该拍死它！\" She swings and hits the fly, then gives a happy thumbs up to the camera. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "No scary or violent content, no static scenes, no multiple scene changes, no real humans, no text overlays.",
+  "voiceover": {
+    "hook": "哎呀，好讨厌的虫子！看我不拍死它！",
+    "main": "pest！",
+    "cta": "原来pest就是拍死它！害虫就该拍死它！"
+  },
+  "title": "🐛害虫英文秒记！拍死它！",
+  "description": "害虫英文是pest，谐音拍死它！一秒记住！ #英语启蒙 #趣味英语 #儿童动画",
+  "tags": [
+    "英语单词",
+    "趣味记忆",
+    "害虫",
+    "儿童教育",
+    "拍死它"
+  ],
+  "duration": 10,
+  "episode_number": 61,
+  "_source_word": "pest"
+}

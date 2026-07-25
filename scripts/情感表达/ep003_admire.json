@@ -1,0 +1,27 @@
+{
+  "word": "admire",
+  "phonetic": "/ədˈmaɪər/",
+  "meaning": "羡慕/钦佩",
+  "homophone": "额的妈呀",
+  "memory_hook": "羡慕到喊“额的妈呀”！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy is in a candy shop, looking at a giant rainbow lollipop with wide eyes and drooling. He says in Chinese: \"哇这个棒棒糖也太大了！\" His friend points at the price tag and says in Chinese: \"一百块一根！\" The boy gasps, covers his mouth and says in Chinese: \"额的妈呀！\" Vibrant colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy in the candy shop, still staring at the giant lollipop. He suddenly has a lightbulb moment, eyes light up. He says the English word: \"admire!\" Then says in Chinese: \"原来admire就是额的妈呀！\" He jumps excitedly and points at the lollipop saying in Chinese: \"我超羡慕这个！\" Camera zoom in, comedic timing.",
+  "negative_prompt": "ugly, deformed, blurry, low quality, static, text overlay, multiple scenes, realistic style",
+  "voiceover": {
+    "hook": "Boy: \"哇这个棒棒糖也太大了！\" Friend: \"一百块一根！\" Boy: \"额的妈呀！\"",
+    "main": "Boy: \"admire！额的妈呀就是admire！\"",
+    "cta": "Boy: \"我超羡慕这个！记得点赞哦！\""
+  },
+  "title": "😱额的妈呀！原来就是admire！",
+  "description": "羡慕到喊妈？一个谐音秒记admire！ #英语启蒙 #搞笑单词 #儿童英语",
+  "tags": [
+    "英语启蒙",
+    "搞笑单词",
+    "儿童英语",
+    "谐音记忆",
+    "admire"
+  ],
+  "duration": 10,
+  "episode_number": 3,
+  "_source_word": "admire"
+}

@@ -1,0 +1,27 @@
+{
+  "word": "puzzle",
+  "phonetic": "/ˈpʌzl/",
+  "meaning": "拼图/谜题",
+  "homophone": "怕走",
+  "memory_hook": "拼图怕走？拼完才能走！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute little boy is sitting on the floor in a colorful bedroom, surrounded by scattered puzzle pieces. He looks confused and frustrated. His mom stands at the door holding a toy and says in Chinese: \"宝贝，我们出去玩吧！\" The boy looks at the messy puzzle on the floor, shakes his head and says in Chinese: \"不行！这个拼图太难了，我还没拼完，我...我有点怕走了！\" Exaggerated worried expression, warm home lighting.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little boy sitting on the floor, suddenly his eyes light up. He slaps his forehead and says the English word: \"puzzle!\" Then says in Chinese: \"原来puzzle就是怕走！拼图没拼完，所以怕走！\" He quickly puts the last piece in, jumps up happily and shouts in Chinese: \"拼完啦！可以走啦！\" Mom gives a thumbs up. Camera zoom in on the completed puzzle, bright cheerful colors.",
+  "negative_prompt": "No scary elements, no dark lighting, no text on screen, no static poses, no multiple scene cuts, no realistic style, no scary characters, no blurry images.",
+  "voiceover": {
+    "hook": "妈妈：宝贝，我们出去玩吧！男孩：不行！这个拼图太难了，我有点怕走了！",
+    "main": "男孩突然大喊：puzzle！原来puzzle就是怕走！",
+    "cta": "男孩：拼图没拼完，所以怕走！拼完啦，可以走啦！"
+  },
+  "title": "🧩拼图怕走？笑死我了！",
+  "description": "拼图没拼完，当然怕走啦！puzzle=怕走，记住了吗？#英语单词 #趣味英语 #儿童英语",
+  "tags": [
+    "英语单词",
+    "趣味英语",
+    "儿童英语",
+    "拼图",
+    "puzzle"
+  ],
+  "duration": 10,
+  "episode_number": 54,
+  "_source_word": "puzzle"
+}

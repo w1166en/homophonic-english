@@ -1,0 +1,27 @@
+{
+  "word": "dinosaur",
+  "phonetic": "/ˈdaɪnəsɔːr/",
+  "meaning": "恐龙",
+  "homophone": "呆脑搔",
+  "memory_hook": "恐龙呆脑搔，呆头呆脑好搞笑！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute cartoon boy is sitting at a desk doing homework, looking confused and scratching his head. A small toy dinosaur sits on his desk. The boy sighs and says in Chinese: \"这道题太难了，我脑袋好呆啊！\" He scratches his head vigorously and says in Chinese: \"呆脑搔呆脑搔，怎么都想不出来！\" Bright colors, exaggerated frustrated expression.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy at the desk, suddenly stops scratching and looks at the toy dinosaur with wide eyes. A lightbulb appears above his head. He picks up the toy dinosaur excitedly and says the English word: \"dinosaur!\" Then says in Chinese: \"原来恐龙就是呆脑搔！\" He laughs happily and hugs the toy dinosaur. Camera zoom in on his smiling face. Vibrant colors, comedic timing.",
+  "negative_prompt": "no text, no watermark, no ugly faces, no scary dinosaurs, no dark colors, no horror elements",
+  "voiceover": {
+    "hook": "男孩说中文：\"呆脑搔呆脑搔，怎么都想不出来！\"",
+    "main": "男孩说英文单词：\"dinosaur！\"然后说中文：\"原来恐龙就是呆脑搔！\"",
+    "cta": "男孩说中文：\"呆头呆脑的恐龙，记住啦！\""
+  },
+  "title": "🦕恐龙=呆脑搔？笑死我了！",
+  "description": "呆脑搔就是恐龙？这个谐音梗绝了！#英语启蒙 #趣味英语 #恐龙",
+  "tags": [
+    "恐龙",
+    "英语单词",
+    "谐音梗",
+    "儿童英语",
+    "趣味学习"
+  ],
+  "duration": 10,
+  "episode_number": 11,
+  "_source_word": "dinosaur"
+}

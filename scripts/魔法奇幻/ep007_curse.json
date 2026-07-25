@@ -1,0 +1,27 @@
+{
+  "word": "curse",
+  "phonetic": "/kɜːrs/",
+  "meaning": "诅咒",
+  "homophone": "渴死",
+  "memory_hook": "渴死我了，我诅咒你！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy is walking in a desert under a hot sun, looking extremely thirsty. He sees a mean-looking cactus blocking a water fountain. The boy points at the cactus and says angrily in Chinese: \"臭仙人掌，挡我喝水！渴死我了！\" He wipes sweat from his forehead, exaggerated frustrated expression. Warm desert tones, vibrant colors.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy in the desert, still looking at the cactus. He suddenly has a lightbulb moment, eyes widen with realization. He says the English word: \"curse!\" Then says in Chinese: \"原来渴死就是curse，诅咒你！\" He shakes his fist playfully at the cactus and laughs. Camera zoom in on his mischievous smile, comedic timing.",
+  "negative_prompt": "No scary elements, no realistic violence, no complex backgrounds, no multiple scene changes, no static frames, no text on screen",
+  "voiceover": {
+    "hook": "男孩说中文：\"臭仙人掌，挡我喝水！渴死我了！\"",
+    "main": "男孩说英文单词：\"curse!\" 然后说中文：\"原来渴死就是curse！\"",
+    "cta": "男孩说中文：\"诅咒你！哈哈哈！\""
+  },
+  "title": "🔥渴死＝诅咒？笑到渴！",
+  "description": "原来渴死就是curse！记单词还能这么搞笑😂 #英语启蒙 #搞笑记单词 #亲子英语",
+  "tags": [
+    "英语单词",
+    "搞笑教学",
+    "儿童英语",
+    "记忆口诀",
+    "亲子学习"
+  ],
+  "duration": 10,
+  "episode_number": 7,
+  "_source_word": "curse"
+}

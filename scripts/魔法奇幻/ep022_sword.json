@@ -1,0 +1,27 @@
+{
+  "word": "sword",
+  "phonetic": "/sɔːrd/",
+  "meaning": "剑",
+  "homophone": "索的",
+  "memory_hook": "骑士说“索的”就是剑！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A little boy dressed as a knight stands in a medieval castle hall, holding a wooden stick. He looks disappointed. His friend, a cartoon dragon, flies in and says in Chinese: \"你不是骑士吗？你的剑呢？\" The boy looks at his stick and sighs, says in Chinese: \"我没有剑，只有这根木棍...\" Exaggerated sad expression, warm colors.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little knight boy in the castle hall. The dragon suddenly pulls out a shiny golden sword from behind and hands it to the boy. The boy's eyes widen in excitement. He holds the sword and says the English word: \"sword!\" Then he says in Chinese: \"原来sword就是索的剑！\" He jumps up happily, swinging the sword gently. The dragon gives a thumbs up. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "dark, scary, violent, realistic, low quality, blurry, text on screen, multiple scenes",
+  "voiceover": {
+    "hook": "小骑士：我没有剑，只有这根木棍...",
+    "main": "小骑士：sword！",
+    "cta": "小骑士：sword就是索的剑！记住了！"
+  },
+  "title": "⚔️sword=索的？骑士笑翻了！",
+  "description": "小朋友一秒记住sword！谐音梗+动画，轻松学单词 #英语启蒙 #儿童英语 #搞笑学习",
+  "tags": [
+    "英语启蒙",
+    "儿童英语",
+    "搞笑学习",
+    "单词记忆",
+    "谐音梗"
+  ],
+  "duration": 10,
+  "episode_number": 22,
+  "_source_word": "sword"
+}

@@ -1,0 +1,27 @@
+{
+  "word": "economy",
+  "phonetic": "/ɪˈkɒnəmi/",
+  "meaning": "经济",
+  "homophone": "一靠农民",
+  "memory_hook": "经济要发展，一靠农民伯伯！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute little boy is sitting at a dinner table with his farmer grandpa. The table is full of vegetables and rice. The boy picks up a big bowl of rice and asks in Chinese: \"爷爷，这些米和菜都是从哪来的呀？\" The grandpa smiles and says in Chinese: \"都是农民伯伯种的！\" The boy takes a big bite and says in Chinese: \"哇，那农民伯伯好厉害！\" Warm lighting, cozy kitchen background, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same boy at the dinner table, suddenly has a lightbulb moment. He puts down the bowl, eyes wide open, and says the English word: \"economy!\" Then says in Chinese: \"原来economy就是一靠农民！\" He claps happily and gives a thumbs up to the camera. Grandpa laughs and pats his head. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "static scene, multiple scene switches, dark lighting, scary characters, realistic style, text overlay, watermark",
+  "voiceover": {
+    "hook": "爷爷：都是农民伯伯种的！男孩：哇，那农民伯伯好厉害！",
+    "main": "男孩：economy！原来economy就是一靠农民！",
+    "cta": "经济靠农民，记住啦！"
+  },
+  "title": "😱原来经济是这么来的！",
+  "description": "一靠农民=economy！10秒记住这个单词！#英语学习 #搞笑记忆法 #儿童教育",
+  "tags": [
+    "英语单词",
+    "趣味记忆",
+    "儿童教育",
+    "economy",
+    "一靠农民"
+  ],
+  "duration": 10,
+  "episode_number": 9,
+  "_source_word": "economy"
+}

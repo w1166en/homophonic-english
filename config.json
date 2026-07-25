@@ -1,0 +1,34 @@
+{
+    "dashscope_api_key": "sk-322035b86484437d8f1d141b1b73e644",
+    "workspace_id": "1186666429034989",
+
+    "script_model": "deepseek-chat",
+    "script_api_key": "sk-8d8ad27577284ce59f199e132cdc259d",
+    "script_api_base": "https://api.deepseek.com/v1",
+    "video_backend": "agnes",
+    "video_model": "wan2.7-t2v-2026-06-12",
+
+    "agnes_api_key": "sk-pvSTPdOwoOUkKu1B0MTCqMco7IJVomnWZWNzpzrfR81Lm8KO",
+    "agnes_api_base": "https://apihub.agnes-ai.com",
+    "agnes_video_model": "agnes-video-v2.0",
+
+    "video_defaults": {
+        "resolution": "720P",
+        "ratio": "9:16",
+        "duration": 10,
+        "prompt_extend": true,
+        "watermark": false
+    },
+
+    "daily_video_limit": 5,
+
+    "platforms": ["douyin", "shipinhao", "xiaohongshu"],
+
+    "paths": {
+        "words_bank": "words_bank.json",
+        "scripts_dir": "scripts",
+        "videos_dir": "videos",
+        "publish_queue": "publish_queue",
+        "prompts_dir": "prompts"
+    }
+}

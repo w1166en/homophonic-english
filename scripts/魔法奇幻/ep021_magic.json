@@ -1,0 +1,27 @@
+{
+  "word": "magic",
+  "phonetic": "/ˈmædʒɪk/",
+  "meaning": "魔法",
+  "homophone": "买鸡客",
+  "memory_hook": "买鸡的客人会魔法！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A little boy runs into a magical kitchen. He sees a wizard chef cooking at a stove. The boy says in Chinese: \"厨师叔叔，我要吃炸鸡！\" The chef waves a wand and says in Chinese: \"想吃得先表演！\" The boy pulls out a coin and says in Chinese: \"看好了，我是买鸡客！\" He tries to do a trick but the coin drops. Chef laughs. Warm colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little boy in the magical kitchen, looking embarrassed as the coin falls. The wizard chef snaps his fingers and a chicken appears. The boy's eyes widen in amazement. He says the English word: \"magic!\" Then says in Chinese: \"原来买鸡客就是魔法！\" He jumps up and high-fives the chef. Camera zoom in on boy's happy face, sparkles around, comedic timing.",
+  "negative_prompt": "No scary elements, no dark lighting, no realistic textures, no text on screen, no static poses, no adult themes.",
+  "voiceover": {
+    "hook": "厨师叔叔，我要吃炸鸡！看好了，我是买鸡客！",
+    "main": "Magic！买鸡客就是魔法！",
+    "cta": "原来买鸡的客人会魔法，快记住吧！"
+  },
+  "title": "🍗买鸡客竟会魔法！",
+  "description": "magic=买鸡客，一秒记住！跟我们一起快乐学单词 #英语启蒙 #趣味记忆",
+  "tags": [
+    "英语单词",
+    "魔法",
+    "儿童英语",
+    "趣味学习",
+    "记忆法"
+  ],
+  "duration": 10,
+  "episode_number": 21,
+  "_source_word": "magic"
+}

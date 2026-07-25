@@ -1,0 +1,27 @@
+{
+  "word": "balloon",
+  "phonetic": "/bəˈluːn/",
+  "meaning": "气球",
+  "homophone": "不伦",
+  "memory_hook": "气球飘走了，这画面太不伦不类！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute little girl is at a birthday party holding a shiny red balloon. She accidentally lets go and the balloon floats up to the ceiling. She jumps to grab it but misses. She pouts and says in Chinese: \"妈妈，气球飞走了，这画面好奇怪啊！\" Her mom looks up and says in Chinese: \"是啊，飘在天上不伦不类的！\" Vibrant party decorations, exaggerated sad expression on girl's face.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little girl at the birthday party, looking up at the red balloon stuck on the ceiling. Suddenly her eyes light up with a big smile. She says the English word: \"balloon!\" Then says in Chinese: \"原来balloon就是不伦啊！\" She giggles and points at the balloon. Camera zooms in on her happy face, confetti falling, warm party atmosphere.",
+  "negative_prompt": "scary, dark, ugly, deformed, low quality, blurry, text, watermark, multiple characters talking at once",
+  "voiceover": {
+    "hook": "妈妈：\"飘在天上不伦不类的！\"",
+    "main": "小女孩：\"balloon！\"",
+    "cta": "小女孩：\"原来balloon就是不伦啊！\""
+  },
+  "title": "🎈气球飞了？不伦不类笑死我！",
+  "description": "气球balloon谐音不伦，一秒记住这个单词！#英语启蒙 #趣味英语 #气球 #儿童动画",
+  "tags": [
+    "英语单词",
+    "谐音记忆",
+    "气球",
+    "balloon",
+    "趣味学习"
+  ],
+  "duration": 10,
+  "episode_number": 56,
+  "_source_word": "balloon"
+}

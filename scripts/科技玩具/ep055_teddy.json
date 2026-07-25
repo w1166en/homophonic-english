@@ -1,0 +1,27 @@
+{
+  "word": "teddy",
+  "phonetic": "/ˈtedi/",
+  "meaning": "泰迪熊",
+  "homophone": "特弟",
+  "memory_hook": "泰迪熊就是我的特弟",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A little boy in pajamas is in his bedroom, hugging a fluffy teddy bear. He looks at the bear and says in Chinese: '你是我的特别弟弟！' Then he hugs it tightly, smiling. Warm bedroom lighting, soft colors, cute expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little boy in pajamas, holding the teddy bear. He suddenly looks at the camera, eyes lighting up. He says the English word: 'teddy!' Then he says in Chinese: '原来teddy就是特弟！' He laughs and gives a thumbs up with the bear. Camera zoom in, warm lighting, comedic timing.",
+  "negative_prompt": "no scary, no dark, no realistic human faces, no text overlays, no static poses",
+  "voiceover": {
+    "hook": "男孩说中文：'你是我的特别弟弟！'",
+    "main": "男孩说英文单词：'teddy!' 然后说中文：'原来teddy就是特弟！'",
+    "cta": "男孩说中文：'泰迪熊就是我的特弟！'"
+  },
+  "title": "🧸泰迪熊叫特弟？笑哭了！",
+  "description": "原来泰迪熊就是特弟！轻松记住teddy～ #趣味英语 #儿童动画",
+  "tags": [
+    "teddy",
+    "泰迪熊",
+    "英语谐音",
+    "儿童英语",
+    "搞笑教学"
+  ],
+  "duration": 10,
+  "episode_number": 55,
+  "_source_word": "teddy"
+}

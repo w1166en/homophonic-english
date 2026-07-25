@@ -1,0 +1,27 @@
+{
+  "word": "castle",
+  "phonetic": "/ˈkɑːsl/",
+  "meaning": "城堡",
+  "homophone": "卡嫂",
+  "memory_hook": "卡在城堡里的嫂子，就是castle！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A little boy in a toy store picks up a toy castle. He tries to put a plastic figure of a woman inside the castle door, but it gets stuck. He pulls and pulls with a funny strained face. He says in Chinese: \"哎呀！嫂子卡在城堡门口了！\" The shopkeeper says in Chinese: \"小朋友，轻一点！\" Bright colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little boy in the toy store, holding the toy castle with the figure still stuck. He suddenly gets a lightbulb moment, eyes wide open, and says the English word: \"castle!\" Then says in Chinese: \"卡嫂就是castle，城堡！\" He laughs and gives a thumbs up. Camera zoom in on his happy face. Vibrant colors, comedic timing.",
+  "negative_prompt": "static image, multiple scenes, realistic style, scary elements, dark lighting, text overlay, adult themes",
+  "voiceover": {
+    "hook": "小男孩：哎呀！嫂子卡在城堡门口了！老板：小朋友，轻一点！",
+    "main": "小男孩：castle！",
+    "cta": "小男孩：卡嫂就是castle，城堡！记住啦！"
+  },
+  "title": "🏰 卡嫂=城堡？笑到肚子疼！",
+  "description": "10秒记住castle！卡嫂卡在城堡里，谐音太魔性了！ #英语单词 #搞笑记忆法 #儿童英语",
+  "tags": [
+    "英语单词",
+    "谐音记忆",
+    "城堡",
+    "castle",
+    "搞笑学习"
+  ],
+  "duration": 10,
+  "episode_number": 34,
+  "_source_word": "castle"
+}

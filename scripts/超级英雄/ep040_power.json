@@ -1,0 +1,27 @@
+{
+  "word": "power",
+  "phonetic": "/ˈpaʊər/",
+  "meaning": "力量",
+  "homophone": "跑我",
+  "memory_hook": "有力量就跑我，跑不过就认输！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy is in a playground, trying to lift a heavy dumbbell but failing. He pants and says in Chinese: '太重了，我举不起来！' A stronger girl walks over, lifts the dumbbell easily with one hand, and smirks. The boy falls to his knees in surprise and shouts in Chinese: '哇，你跑我太远了！' Vibrant colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy on the playground, looking amazed at the girl. He suddenly has a lightbulb moment, eyes widen. He says the English word: 'power!' Then says in Chinese: '原来power就是跑我！有力量就跑我！' He laughs and gives a thumbs up to the camera. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "ugly, blurry, low quality, dark, scary, static, text overlay, multiple scenes, realistic style, noisy background",
+  "voiceover": {
+    "hook": "男孩：太重了，我举不起来！女孩：（轻松举起）男孩：哇，你跑我太远了！",
+    "main": "男孩：power！原来power就是跑我！",
+    "cta": "有力量就跑我，跑不过就认输！"
+  },
+  "title": "💪power=跑我？笑到肚子疼！",
+  "description": "一秒记住power！谐音记忆法，孩子笑翻还能学单词！#英语启蒙 #搞笑记忆",
+  "tags": [
+    "power",
+    "跑我",
+    "英语谐音",
+    "搞笑学习",
+    "儿童英语"
+  ],
+  "duration": 10,
+  "episode_number": 40,
+  "_source_word": "power"
+}

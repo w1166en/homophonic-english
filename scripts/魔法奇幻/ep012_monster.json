@@ -1,0 +1,27 @@
+{
+  "word": "monster",
+  "phonetic": "/ˈmɒnstər/",
+  "meaning": "怪物",
+  "homophone": "懵死他",
+  "memory_hook": "怪物出现，懵死他！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A little boy is playing hide-and-seek in his bedroom at night. He hides under the bed, trembling. Suddenly, a fuzzy purple monster with big eyes pops out from behind the curtain. The boy freezes in shock, mouth wide open. He says in Chinese: \"天哪有怪物！我完全懵了！\" The monster waves its claws playfully. Warm bedroom lighting, exaggerated cartoon expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little boy under the bed, looking at the fuzzy purple monster. The monster tilts its head curiously. The boy's eyes light up with realization. He says the English word: \"monster!\" Then he says in Chinese: \"monster就是懵死他！看到怪物都懵了！\" The monster nods happily. The boy laughs and gives a thumbs up. Camera zooms in on both, vibrant colors, comedic timing.",
+  "negative_prompt": "No scary or horror elements, no dark shadows, no realistic monsters, no violence, no text on screen, no static characters.",
+  "voiceover": {
+    "hook": "男孩说中文：\"天哪有怪物！我完全懵了！\"",
+    "main": "男孩说英文单词：\"monster！\" 然后说中文：\"monster就是懵死他！\"",
+    "cta": "男孩说中文：\"怪物出现，懵死他！跟我一起记！\""
+  },
+  "title": "怪物出现？懵死他！😂",
+  "description": "怪物monster=懵死他！看到怪物就懵了！第12集来啦！#英语单词 #趣味记忆",
+  "tags": [
+    "英语启蒙",
+    "趣味记忆",
+    "怪物",
+    "儿童动画",
+    "亲子英语"
+  ],
+  "duration": 10,
+  "episode_number": 12,
+  "_source_word": "monster"
+}

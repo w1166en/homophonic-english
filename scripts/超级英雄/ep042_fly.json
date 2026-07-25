@@ -1,0 +1,27 @@
+{
+  "word": "fly",
+  "phonetic": "/flaɪ/",
+  "meaning": "飞",
+  "homophone": "福来",
+  "memory_hook": "福气飞来，就是fly！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute little boy stands in a park looking up at the sky. He sees a red envelope floating in the wind. He jumps to grab it and says excitedly in Chinese: \"哇！天上有个红包飞过来了！福气来了！\" He chases after it happily. Bright colors, exaggerated joyful expression, slow motion effect.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little boy in the park, holding the red envelope. He stops running, looks at the envelope, then has a sudden realization. Eyes light up with a sparkle. He says the English word: \"fly!\" Then says in Chinese: \"福气来了就是fly！\" He flaps his arms like wings and laughs, giving a big thumbs up to the camera. Camera zoom in, magical sparkles around him, comedic timing.",
+  "negative_prompt": "No scary elements, no dark colors, no realistic style, no text on screen, no multiple characters, no violence, no shadows.",
+  "voiceover": {
+    "hook": "小男孩喊：哇！天上有个红包飞过来了！福气来了！",
+    "main": "小男孩说：fly！福气来了就是fly！",
+    "cta": "小男孩说：记住啦！福来fly！"
+  },
+  "title": "🦅福气飞来就是fly！",
+  "description": "原来fly就是福气来了！看完再也忘不掉！ #英语单词 #趣味记忆 #儿童英语",
+  "tags": [
+    "英语启蒙",
+    "趣味记忆",
+    "儿童英语",
+    "fly",
+    "福来"
+  ],
+  "duration": 10,
+  "episode_number": 42,
+  "_source_word": "fly"
+}

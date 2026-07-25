@@ -1,0 +1,27 @@
+{
+  "word": "dolphin",
+  "phonetic": "/ˈdɒlfɪn/",
+  "meaning": "海豚",
+  "homophone": "都疯了",
+  "memory_hook": "海豚表演太精彩，观众都疯了！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A little girl and her dad are sitting in an aquarium, watching a dolphin show. The dolphin jumps through a hoop and splashes water everywhere. The dad gets soaked and stands up angrily. The little girl giggles and says in Chinese: \"爸爸你看海豚多可爱啊！\" The dad wipes his face and says in Chinese: \"可爱什么啊，我全身都湿了，观众都疯了！\" Vibrant colors, exaggerated wet expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little girl in the aquarium, pointing at the dolphin swimming in the pool. She suddenly has a lightbulb moment, eyes sparkle. She says the English word: \"dolphin!\" Then says in Chinese: \"原来dolphin就是都疯了！\" She and the wet dad laugh together, giving a thumbs up to the camera. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "ugly, scary, low quality, distorted faces, blurry, static scene, multiple scene changes, dark lighting, realistic horror style, text overlay",
+  "voiceover": {
+    "hook": "爸爸：观众都疯了！",
+    "main": "小女孩：dolphin！原来dolphin就是都疯了！",
+    "cta": "两人一起：都疯了！哈哈！"
+  },
+  "title": "🐬海豚=都疯了？笑到肚子疼！",
+  "description": "看完这个视频，一辈子忘不了dolphin！ #英语单词 #搞笑记忆法 #亲子英语",
+  "tags": [
+    "英语单词",
+    "搞笑记忆",
+    "海豚",
+    "亲子英语",
+    "儿童动画"
+  ],
+  "duration": 10,
+  "episode_number": 32,
+  "_source_word": "dolphin"
+}

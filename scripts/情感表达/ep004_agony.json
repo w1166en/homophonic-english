@@ -1,0 +1,27 @@
+{
+  "word": "agony",
+  "phonetic": "/ˈæɡəni/",
+  "meaning": "痛苦",
+  "homophone": "爱过你",
+  "memory_hook": "爱过你却让我很痛苦",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute cartoon girl sits on a park bench, holding a wilted flower. She looks sad and sighs deeply. Her friend, a cartoon boy, walks over and asks in Chinese: \"你怎么了？\" The girl drops the flower and says in Chinese: \"唉，爱过你...\" She covers her face dramatically. Soft blue lighting, exaggerated sad expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon girl on the park bench, still looking sad. Suddenly she sits up straight, eyes light up with realization. She says the English word: \"agony!\" Then says in Chinese: \"原来agony就是爱过你！\" She wipes her fake tears and smiles, giving a thumbs up. Her friend pats her shoulder. Camera zoom in on her happy face, warm lighting, comedic timing.",
+  "negative_prompt": "No text overlays, no real humans, no scary elements, no static poses, no blurry background",
+  "voiceover": {
+    "hook": "女孩叹气说：\"唉，爱过你...\" 朋友问：\"你怎么了？\"",
+    "main": "女孩突然说：\"agony！\" 然后说：\"原来agony就是爱过你！\"",
+    "cta": "女孩擦擦眼泪笑着说：\"爱过你却让我很痛苦，记住了！\""
+  },
+  "title": "💔爱过你=痛苦？笑哭了！",
+  "description": "谐音记单词第4弹！agony=爱过你，太扎心了😂 #英语单词 #搞笑记忆 #儿童英语",
+  "tags": [
+    "英语单词",
+    "谐音记忆",
+    "儿童英语",
+    "搞笑学习",
+    "agony"
+  ],
+  "duration": 10,
+  "episode_number": 4,
+  "_source_word": "agony"
+}

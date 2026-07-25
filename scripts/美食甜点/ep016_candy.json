@@ -1,0 +1,27 @@
+{
+  "word": "candy",
+  "phonetic": "/ˈkændi/",
+  "meaning": "糖果",
+  "homophone": "看弟",
+  "memory_hook": "弟弟看糖果，就叫candy！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A little boy sits on a park bench, looking sadly at his younger brother who is eating a lollipop. The younger brother waves the candy in front of him and says in Chinese: '哥哥你看，弟弟有糖！' The older brother pouts and says in Chinese: '弟弟你看着我吃，我好馋啊！' Vibrant colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same two brothers on the park bench. The older brother suddenly has a lightbulb moment, eyes widen. He points at the candy and says the English word: 'candy!' Then says in Chinese: '原来candy就是看弟！' He laughs and grabs the candy, younger brother looks surprised. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "static image, blurry, low quality, text overlay, multiple languages, realistic style, scary elements",
+  "voiceover": {
+    "hook": "弟弟你看着我吃，我好馋啊！",
+    "main": "candy！原来candy就是看弟！",
+    "cta": "弟弟看糖果，就叫candy，记住了吗？"
+  },
+  "title": "🍬弟弟看糖=candy！笑疯了",
+  "description": "弟弟看着你吃糖，就是candy！谐音记忆法，一秒记住单词！#英语启蒙 #搞笑 #记忆法",
+  "tags": [
+    "英语启蒙",
+    "搞笑",
+    "谐音记忆",
+    "儿童动画",
+    "单词速记"
+  ],
+  "duration": 10,
+  "episode_number": 16,
+  "_source_word": "candy"
+}

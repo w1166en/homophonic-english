@@ -1,0 +1,27 @@
+{
+  "word": "climb",
+  "phonetic": "/klaɪm/",
+  "meaning": "攀爬",
+  "homophone": "可来母",
+  "memory_hook": "妈妈快来，我要爬！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute little boy stands at the bottom of a giant tree, looking up with determination. He grabs a branch and starts to climb, but slips and lands on his bottom. He rubs his head and shouts in Chinese: \"妈妈快来帮我！这棵树太高了！\" A mother squirrel watches from a branch, shaking her head. Vibrant forest colors, exaggerated comedic expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little boy now standing confidently at the base of the tree, holding a rope. He looks at the camera with a cheeky grin and says the English word: \"climb!\" Then he says in Chinese: \"climb就是可来母——妈妈快来帮我爬！\" He grabs the rope and zips up the tree like a monkey, landing on a branch with a thumbs up. Camera zoom in, bright sunlight, triumphant pose.",
+  "negative_prompt": "blurry, low quality, dark lighting, scary elements, text on screen, realistic human faces, multiple scenes, static camera, no dialogue",
+  "voiceover": {
+    "hook": "妈妈快来帮我！这棵树太高了！",
+    "main": "climb！",
+    "cta": "climb就是可来母——妈妈快来帮我爬！"
+  },
+  "title": "🌳爬树神技！1秒记住climb",
+  "description": "climb谐音'可来母'，妈妈快来帮我爬！3岁宝宝都能秒记 #英语启蒙 #趣味英语 #亲子英语",
+  "tags": [
+    "climb",
+    "英语单词",
+    "谐音记忆",
+    "儿童英语",
+    "英语启蒙"
+  ],
+  "duration": 10,
+  "episode_number": 45,
+  "_source_word": "climb"
+}

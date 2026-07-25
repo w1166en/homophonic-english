@@ -1,0 +1,27 @@
+{
+  "word": "spider",
+  "phonetic": "/ˈspaɪdər/",
+  "meaning": "蜘蛛",
+  "homophone": "死拜的",
+  "memory_hook": "蜘蛛来了快死拜的，求饶！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy is sitting on a chair in his bedroom, eating a cookie. Suddenly a big hairy spider drops from the ceiling and lands on his head. The boy freezes, eyes wide open in terror. He whispers in Chinese: \"救命啊...蜘蛛在我头上！\" He starts trembling and shouts in Chinese: \"完了完了，死拜的了！\" Vibrant colors, exaggerated comedic expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy with spider still on his head, now sweating and shaking. He takes a deep breath, closes his eyes, and suddenly says the English word: \"spider!\" Then he opens his eyes, looks at the camera with a relieved smile and says in Chinese: \"原来spider就是死拜的！\" He gently picks up the spider, puts it on the table, and gives a thumbs up. Camera zoom in on his happy face, vibrant colors, comedic timing.",
+  "negative_prompt": "realistic, scary, dark, horror, ugly spider, disturbing, sad, static camera, blurry, low quality, text overlay",
+  "voiceover": {
+    "hook": "男孩惊恐地喊：\"救命啊...蜘蛛在我头上！完了完了，死拜的了！\"",
+    "main": "男孩突然顿悟，说出英文单词：\"spider！\"然后说：\"原来spider就是死拜的！\"",
+    "cta": "男孩开心地说：\"记住啦，蜘蛛来了就死拜的求饶！\""
+  },
+  "title": "🕷️蜘蛛来了快死拜的！",
+  "description": "蜘蛛=死拜的？这个谐音太魔性了！一看就记住！#英语启蒙 #趣味记单词",
+  "tags": [
+    "英语启蒙",
+    "趣味记单词",
+    "儿童英语",
+    "搞笑动画",
+    "spider"
+  ],
+  "duration": 10,
+  "episode_number": 28,
+  "_source_word": "spider"
+}

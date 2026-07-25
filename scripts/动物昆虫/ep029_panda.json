@@ -1,0 +1,27 @@
+{
+  "word": "panda",
+  "phonetic": "/ˈpændə/",
+  "meaning": "熊猫",
+  "homophone": "盼大",
+  "memory_hook": "盼大盼大，熊猫盼长大！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A little boy stands in front of a pet shop window, staring at a cute baby panda inside. The boy sighs and says in Chinese: \"妈妈，这只熊猫好小啊，什么时候能长大？\" The mother says in Chinese: \"别急，你要多盼它长大！\" The boy nods eagerly, pressing his face against the glass. Soft warm colors, cute expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little boy and mother outside the pet shop. The boy suddenly has a bright idea, eyes sparkling. He says the English word: \"panda!\" Then says in Chinese: \"原来panda就是盼大！\" He laughs and hugs the glass, while the baby panda waves back. Camera zoom in, vibrant colors, joyful ending.",
+  "negative_prompt": "dark lighting, scary expressions, static scene, multiple scene changes, realistic style, low resolution, blurry, text overlay",
+  "voiceover": {
+    "hook": "妈妈：别急，你要多盼它长大！",
+    "main": "男孩：panda！",
+    "cta": "男孩：原来panda就是盼大！"
+  },
+  "title": "🐼熊猫盼大！一秒记住panda",
+  "description": "搞笑谐音记单词！panda=盼大，熊猫盼长大！ #英语启蒙 #趣味记单词 #儿童英语",
+  "tags": [
+    "英语启蒙",
+    "趣味记单词",
+    "儿童英语",
+    "谐音记忆",
+    "panda"
+  ],
+  "duration": 10,
+  "episode_number": 29,
+  "_source_word": "panda"
+}

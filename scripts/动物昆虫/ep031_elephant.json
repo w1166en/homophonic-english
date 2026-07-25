@@ -1,0 +1,27 @@
+{
+  "word": "elephant",
+  "phonetic": "/ˈelɪfənt/",
+  "meaning": "大象",
+  "homophone": "爱了翻腾",
+  "memory_hook": "大象爱了，在泥里翻腾！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A little boy and his mom are at a zoo, watching a giant elephant. The elephant is rolling happily in a muddy puddle, splashing mud everywhere. The boy covers his face and says in Chinese: \"妈妈你看这大象，好脏啊！\" The mom laughs and says in Chinese: \"它好像很爱这样玩！\" The boy shakes his head and says in Chinese: \"它爱了翻腾！\" Vibrant colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little boy at the zoo, watching the elephant roll in the mud. He suddenly has a lightbulb moment, eyes widen with excitement. He says the English word: \"elephant!\" Then says in Chinese: \"原来elephant就是爱了翻腾的大象！\" He laughs and gives a thumbs up to the camera. The elephant trumpets happily behind him. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "scary, dark, realistic, horror, ugly, deformed, low quality, blurry, text, watermark, static, no movement",
+  "voiceover": {
+    "hook": "妈妈你看这大象，好脏啊！它爱了翻腾！",
+    "main": "elephant！",
+    "cta": "原来elephant就是爱了翻腾的大象！"
+  },
+  "title": "🐘大象爱了翻腾！秒记elephant",
+  "description": "大象爱翻泥巴，就是elephant！搞笑谐音记忆法，孩子笑到停不下来！ #英语启蒙 #趣味记单词 #儿童英语",
+  "tags": [
+    "英语启蒙",
+    "趣味记单词",
+    "儿童英语",
+    "亲子教育",
+    "搞笑学习"
+  ],
+  "duration": 10,
+  "episode_number": 31,
+  "_source_word": "elephant"
+}

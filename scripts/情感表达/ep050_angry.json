@@ -1,0 +1,27 @@
+{
+  "word": "angry",
+  "phonetic": "/ˈæŋɡri/",
+  "meaning": "生气",
+  "homophone": "俺哥累",
+  "memory_hook": "俺哥累得直跺脚，原来他生气了！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A little boy is playing video games in his living room. His older brother comes in and trips over the game controller cord, falling flat on his face. The brother gets up with a red face, steam coming out of his ears. The little boy says in Chinese: \"哥你没事吧？\" The brother stomps his foot and says in Chinese: \"俺哥累！俺哥好累啊！\" Vibrant colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little boy and angry brother in the living room. The little boy looks at his brother stomping, then suddenly has a lightbulb moment, eyes widen. He says the English word: \"angry!\" Then says in Chinese: \"俺哥累就是angry！哥哥生气就是俺哥累！\" He laughs and points at his brother. The brother stops stomping and looks confused. Camera zoom in on the little boy's smiling face, comedic timing.",
+  "negative_prompt": "no text, no watermarks, no low quality, no deformed faces, no scary expressions",
+  "voiceover": {
+    "hook": "小弟弟：哥你没事吧？哥哥：俺哥累！俺哥好累啊！（跺脚）",
+    "main": "小弟弟：angry！俺哥累就是angry！",
+    "cta": "小弟弟：记住啦，俺哥累=angry=生气！"
+  },
+  "title": "🤯俺哥累？原来就是生气！",
+  "description": "英语单词angry秒记！俺哥累=angry，笑到肚子疼 #英语启蒙 #搞笑学英语",
+  "tags": [
+    "英语单词",
+    "趣味记忆",
+    "儿童英语",
+    "搞笑动画",
+    "亲子教育"
+  ],
+  "duration": 10,
+  "episode_number": 50,
+  "_source_word": "angry"
+}

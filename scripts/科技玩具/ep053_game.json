@@ -1,0 +1,27 @@
+{
+  "word": "game",
+  "phonetic": "/ɡeɪm/",
+  "meaning": "游戏",
+  "homophone": "给母",
+  "memory_hook": "给妈妈玩游戏，就是game！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute little boy is sitting on the living room floor, holding a game controller and staring at a blank TV screen. His mom walks in and asks in Chinese: \"宝贝，你在干嘛？\" The boy whines in Chinese: \"妈妈，电视坏了，我不能玩了！\" Mom sighs and hands him a board game. The boy frowns and says in Chinese: \"我不要玩这个，我要玩那个给母的！\" Exaggerated sad expression, cozy home lighting.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little boy on the living room floor, suddenly his eyes light up. He points at the board game and shouts the English word: \"game!\" Then he says in Chinese: \"原来game就是给母的游戏！给妈妈玩的！\" He laughs and hugs the board game. Mom pats his head and smiles. Camera zoom in on his happy face, warm family atmosphere.",
+  "negative_prompt": "No scary elements, no dark lighting, no text on screen, no blurry motion, no realistic violence.",
+  "voiceover": {
+    "hook": "妈妈，我要玩那个给母的！",
+    "main": "Game！",
+    "cta": "原来game就是给妈妈玩的游戏呀！"
+  },
+  "title": "🎮 Game=给母？笑死我了！",
+  "description": "给妈妈玩游戏，就是game！第53集，边笑边记单词！ #英语启蒙 #搞笑动画 #亲子",
+  "tags": [
+    "英语单词",
+    "搞笑动画",
+    "亲子英语",
+    "游戏学习",
+    "给母"
+  ],
+  "duration": 10,
+  "episode_number": 53,
+  "_source_word": "game"
+}

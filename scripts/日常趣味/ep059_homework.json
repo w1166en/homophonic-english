@@ -1,0 +1,27 @@
+{
+  "word": "homework",
+  "phonetic": "/ˈhəʊmwɜːrk/",
+  "meaning": "作业",
+  "homophone": "吼母我客",
+  "memory_hook": "妈妈吼我：快做作业！客人来了！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute boy is lying on his desk at home, looking bored. His mom enters the room angrily, hands on hips. She says in Chinese: \"作业写完了没？\" The boy shakes his head and sighs. Mom shouts in Chinese: \"你等着，看我吼你！\" The boy covers his ears. Warm home lighting, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same boy at his desk, mom is still angry. Suddenly a doorbell rings, a guest arrives. Mom says in Chinese: \"有客人来了！\" The boy has a lightbulb moment, eyes light up. He says the English word: \"homework!\" Then says in Chinese: \"homework就是吼母我客——妈妈吼我，客人来了！\" He laughs and gives a thumbs up. Camera zoom in, comedic timing, vibrant colors.",
+  "negative_prompt": "No scary elements, no horror, no violence, no static images, no realistic human faces, no blurry scenes, no text on screen, no multiple scene switches",
+  "voiceover": {
+    "hook": "妈妈：作业写完了没？男孩：还没呢……妈妈：看我吼你！",
+    "main": "男孩突然说：homework！原来homework就是吼母我客——妈妈吼我，客人来了！",
+    "cta": "哈哈，记住啦！homework就是吼母我客！"
+  },
+  "title": "🔥作业=吼母我客？笑到肚子疼！",
+  "description": "用谐音梗秒记homework，妈妈吼我+客人来了！ #英语单词 #搞笑记忆法 #儿童英语",
+  "tags": [
+    "英语单词",
+    "谐音记忆",
+    "儿童教育",
+    "搞笑动画",
+    "作业"
+  ],
+  "duration": 10,
+  "episode_number": 59,
+  "_source_word": "homework"
+}

@@ -1,0 +1,27 @@
+{
+  "word": "speed",
+  "phonetic": "/spiːd/",
+  "meaning": "速度",
+  "homophone": "死逼的",
+  "memory_hook": "跑得死逼的快，就是速度！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute cartoon boy is racing against a cheetah in a park. The boy is running as fast as he can, sweating, but the cheetah is way ahead. The boy's mom shouts from the sideline in Chinese: \"儿子加油啊！你跑得也太慢了吧！\" The boy pants heavily, falls to his knees, and cries in Chinese: \"妈！这太死逼的了！我跑不动了！\" Exaggerated expressions, vibrant colors, motion blur on the cheetah.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same exhausted boy on the grass, looking up at the cheetah. He suddenly has a lightbulb moment, eyes widen, and slaps his forehead. He says the English word: \"speed!\" Then he grins and says in Chinese: \"死逼的原来是速度！\" He jumps up and starts running again with new energy, cheetah looks surprised. Camera zoom in on the boy's determined face, comedic timing, vibrant colors.",
+  "negative_prompt": "blurry, dark, scary, low quality, text, watermark, multiple scenes, static, realistic",
+  "voiceover": {
+    "hook": "妈妈喊：儿子加油啊！你跑得也太慢了吧！男孩哭喊：妈！这太死逼的了！我跑不动了！",
+    "main": "男孩突然喊出英文：speed！然后说：死逼的原来是速度！",
+    "cta": "男孩跳起来边跑边说：死逼的speed，记住啦！"
+  },
+  "title": "🏃‍♂️死逼的竟然是速度？！",
+  "description": "跑得死逼的快，就是speed！#英语启蒙 #搞笑学英语 #死逼的",
+  "tags": [
+    "英语启蒙",
+    "搞笑学英语",
+    "儿童动画",
+    "speed",
+    "死逼的"
+  ],
+  "duration": 10,
+  "episode_number": 41,
+  "_source_word": "speed"
+}

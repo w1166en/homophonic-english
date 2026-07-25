@@ -1,0 +1,27 @@
+{
+  "word": "monkey",
+  "phonetic": "/ˈmʌŋki/",
+  "meaning": "猴子",
+  "homophone": "忙死",
+  "memory_hook": "猴子忙死，累趴了！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon monkey in a jungle is juggling bananas while running on a treadmill, sweating heavily. A boy standing nearby says in Chinese: '小猴子你干嘛呢？' The monkey pants and says in Chinese: '我太忙了！忙死我了！' The boy laughs. Vibrant jungle colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy and monkey in the jungle. The monkey stops running, collapses on the ground, exhausted. The boy points at the monkey and says in Chinese: '你这么忙，就是忙死！' The monkey suddenly says the English word: 'monkey!' Then the boy says in Chinese: '原来monkey就是忙死！' They both laugh and high-five. Camera zoom in, comedic timing, vibrant colors.",
+  "negative_prompt": "blurry, low quality, static, text on screen, multiple scenes, narrator voice",
+  "voiceover": {
+    "hook": "小猴子你干嘛呢？我太忙了！忙死我了！",
+    "main": "你这么忙，就是忙死！monkey！",
+    "cta": "原来monkey就是忙死！记住了吗？"
+  },
+  "title": "🐒猴子忙死？笑到肚子疼！",
+  "description": "猴子说忙死，原来就是monkey！#英语单词 #搞笑教学 #儿童动画",
+  "tags": [
+    "monkey",
+    "忙死",
+    "英语单词",
+    "搞笑教学",
+    "儿童动画"
+  ],
+  "duration": 10,
+  "episode_number": 30,
+  "_source_word": "monkey"
+}

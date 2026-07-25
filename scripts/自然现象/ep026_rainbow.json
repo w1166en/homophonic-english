@@ -1,0 +1,27 @@
+{
+  "word": "rainbow",
+  "phonetic": "/ˈreɪnbəʊ/",
+  "meaning": "彩虹",
+  "homophone": "淋宝宝",
+  "memory_hook": "彩虹出现，小心淋到宝宝！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute baby is playing in a puddle after a rain. Suddenly the sky clears and a bright rainbow appears. The baby looks up curiously. The baby's mom rushes over holding an umbrella. Mom says in Chinese: \"快进来宝宝！下雨天淋湿了会感冒的！\" The baby giggles and points at the rainbow. Exaggerated expressions, vibrant colors.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same baby and mom standing under a colorful rainbow. The mom looks at the rainbow and has a lightbulb moment, eyes widen. Mom says the English word: \"rainbow!\" Then says in Chinese: \"原来rainbow就是淋宝宝！\" The baby claps and laughs. Mom gives a thumbs up to the camera. Camera zoom in on the rainbow, vibrant colors, comedic timing.",
+  "negative_prompt": "ugly, deformed, blurry, low quality, static, text, watermark, scary, dark, realistic, photo",
+  "voiceover": {
+    "hook": "妈妈：快进来宝宝！下雨天淋湿了会感冒的！",
+    "main": "妈妈：rainbow！",
+    "cta": "妈妈：原来rainbow就是淋宝宝！"
+  },
+  "title": "🌈 彩虹=淋宝宝？笑哭了！",
+  "description": "宝宝看彩虹，妈妈急得喊淋宝宝！笑死我了！ #趣味英语 #英语启蒙 #搞笑",
+  "tags": [
+    "rainbow",
+    "彩虹",
+    "趣味英语",
+    "英语启蒙",
+    "搞笑"
+  ],
+  "duration": 10,
+  "episode_number": 26,
+  "_source_word": "rainbow"
+}

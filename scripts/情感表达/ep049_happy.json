@@ -1,0 +1,27 @@
+{
+  "word": "happy",
+  "phonetic": "/ˈhæpi/",
+  "meaning": "快乐",
+  "homophone": "嗨皮",
+  "memory_hook": "嗨皮嗨皮，快乐到飞起！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy is sitting at a birthday party table, looking sad and grumpy. His friend brings a huge cake with candles. The boy frowns and says in Chinese: \"我不想吃蛋糕，今天一点都不快乐！\" The friend says in Chinese: \"那我们来玩嗨皮游戏！\" The boy looks confused and says in Chinese: \"嗨皮？什么是嗨皮？\" Vibrant colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy at the birthday party, suddenly jumps up with a big smile as the friend pulls out party poppers. The boy's eyes light up and he shouts the English word: \"happy!\" Then he says in Chinese: \"原来嗨皮就是happy，快乐的意思！\" He starts dancing happily with confetti falling. Camera zoom in on his joyful face, vibrant colors, comedic timing.",
+  "negative_prompt": "no scary elements, no violence, no dark colors, no text on screen, no static characters",
+  "voiceover": {
+    "hook": "男孩说中文：\"我不想吃蛋糕，今天一点都不快乐！\" 朋友说中文：\"那我们来玩嗨皮游戏！\"",
+    "main": "男孩突然喊出英文单词：\"happy!\" 然后说中文：\"原来嗨皮就是happy！\"",
+    "cta": "男孩笑着对镜头说中文：\"快乐就是嗨皮，嗨皮就是happy！快跟我一起嗨皮起来！\""
+  },
+  "title": "🎉快乐就是嗨皮！",
+  "description": "原来happy就是嗨皮！一秒记住这个单词！#英语启蒙 #快乐学习 #趣味英语",
+  "tags": [
+    "英语启蒙",
+    "快乐学习",
+    "趣味英语",
+    "儿童动画",
+    "单词记忆"
+  ],
+  "duration": 10,
+  "episode_number": 49,
+  "_source_word": "happy"
+}

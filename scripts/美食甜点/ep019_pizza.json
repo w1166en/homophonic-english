@@ -1,0 +1,27 @@
+{
+  "word": "pizza",
+  "phonetic": "/ˈpiːtsə/",
+  "meaning": "披萨",
+  "homophone": "劈萨",
+  "memory_hook": "pizza就是劈开的披萨！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy is sitting at a kitchen table with a whole round pizza on a plate. He looks confused and picks up a giant knife. He says in Chinese: \"这披萨这么大，怎么吃啊？\" His mom walks in and says in Chinese: \"用刀切开啊！\" The boy raises the knife high and shouts in Chinese: \"看我劈开它！\" Exaggerated expressions, vibrant colors.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy in the kitchen, holding the knife as he slices the pizza in half with a dramatic chop. He looks at the pizza, eyes widen in surprise. He says the English word: \"pizza!\" Then says in Chinese: \"原来pizza就是劈萨！\" He laughs and takes a big bite of the pizza slice, giving a thumbs up. Camera zoom in, comedic timing, vibrant colors.",
+  "negative_prompt": "ugly, deformed, blurry, low quality, static, text on screen, multiple scenes, realistic style",
+  "voiceover": {
+    "hook": "男孩：这披萨这么大，怎么吃啊？妈妈：用刀切开啊！男孩：看我劈开它！",
+    "main": "男孩：pizza！原来pizza就是劈萨！",
+    "cta": "男孩：劈开的披萨，记住了吗？"
+  },
+  "title": "🍕劈萨！笑死人的英语记忆法",
+  "description": "pizza就是劈萨！一秒记住英语单词#趣味英语 #儿童英语 #记忆法",
+  "tags": [
+    "趣味英语",
+    "儿童英语",
+    "记忆法",
+    "披萨",
+    "搞笑学习"
+  ],
+  "duration": 10,
+  "episode_number": 19,
+  "_source_word": "pizza"
+}

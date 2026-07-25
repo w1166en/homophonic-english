@@ -1,0 +1,27 @@
+{
+  "word": "thunder",
+  "phonetic": "/ˈθʌndər/",
+  "meaning": "雷声",
+  "homophone": "散的",
+  "memory_hook": "雷声一响，大家全散！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy is playing with his toy car in a sunny park. Suddenly dark clouds appear. His mother runs over and says in Chinese: \"快走，打雷了！\" The boy looks up, scared, and shouts in Chinese: \"啊！大家都散了吧！\" He grabs his toys and starts running. Exaggerated panicked expressions, vibrant colors.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy stops running and has a lightbulb moment, eyes widen. He looks at the sky and says the English word: \"thunder!\" Then he says in Chinese: \"thunder就是散的！雷一响大家全散了！\" He laughs and gives a thumbs up to the camera. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "static image, blurry, low resolution, realistic, scary, dark, multiple scenes, text on screen, narrator voice",
+  "voiceover": {
+    "hook": "妈妈：快走，打雷了！男孩：啊！大家都散了吧！",
+    "main": "男孩：thunder！",
+    "cta": "男孩：thunder就是散的！雷一响大家全散了！"
+  },
+  "title": "🌩️打雷就喊“散的”！",
+  "description": "雷声thunder就是散的！10秒记住这个单词！#英语启蒙 #趣味英语 #儿童动画",
+  "tags": [
+    "英语单词",
+    "趣味记忆",
+    "儿童英语",
+    "雷声",
+    "thunder"
+  ],
+  "duration": 10,
+  "episode_number": 27,
+  "_source_word": "thunder"
+}

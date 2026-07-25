@@ -1,0 +1,27 @@
+{
+  "word": "alien",
+  "phonetic": "/ˈeɪliən/",
+  "meaning": "外星人",
+  "homophone": "诶脸",
+  "memory_hook": "外星人诶脸，快看他的脸！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A little boy is playing in his backyard at night. He looks up at the sky and sees a glowing UFO landing. A cute green alien with big eyes steps out. The boy is shocked and says in Chinese: \"哇这是什么鬼！\" The alien touches its own face and looks confused. The boy points and says in Chinese: \"诶！脸！\" Vibrant colors, exaggerated expressions, starry sky.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little boy and cute green alien in the backyard. The boy has a lightbulb moment, eyes widen, and he points excitedly. He says the English word: \"alien!\" Then says in Chinese: \"诶脸就是alien！\" The alien nods happily and touches its face again. The boy laughs and gives a thumbs up. Camera zoom in on both characters smiling. Comedic timing, vibrant colors.",
+  "negative_prompt": "No scary aliens, no dark scenes, no violence, no text on screen, no static poses, no blurry faces.",
+  "voiceover": {
+    "hook": "小男孩指着外星人说中文：\"哇这是什么鬼！诶！脸！\"",
+    "main": "小男孩说英文单词：\"alien！\"然后说中文：\"诶脸就是alien！\"",
+    "cta": "小男孩和外星人一起笑着竖大拇指，字幕出现：记住啦！"
+  },
+  "title": "👽外星人叫诶脸？笑死我了！",
+  "description": "外星人叫alien，谐音诶脸！记住这个单词超简单！#英语启蒙 #搞笑英语 #儿童动画",
+  "tags": [
+    "英语启蒙",
+    "搞笑英语",
+    "儿童动画",
+    "背单词",
+    "亲子学习"
+  ],
+  "duration": 10,
+  "episode_number": 38,
+  "_source_word": "alien"
+}

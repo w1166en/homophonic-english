@@ -1,0 +1,27 @@
+{
+  "word": "teacher",
+  "phonetic": "/ˈtiːtʃər/",
+  "meaning": "老师",
+  "homophone": "提扯",
+  "memory_hook": "老师提扯着嗓子喊上课",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute boy is sitting in a classroom, looking bored. A strict teacher with glasses is standing at the front, pulling at her own collar and shouting loudly. The teacher says in Chinese: \"都给我坐好！上课了！\" The boy covers his ears and whispers to his friend in Chinese: \"这个老师怎么老提扯着嗓子喊啊！\" Colorful classroom, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cute boy in the classroom, suddenly has a lightbulb moment, eyes wide open. He looks at the teacher and says the English word: \"teacher!\" Then says in Chinese: \"原来teacher就是提扯！\" He laughs and gives a thumbs up to the camera. The teacher in the background looks confused. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "No static scenes, no text on screen, no scary faces, no dark lighting, no multiple scene switches.",
+  "voiceover": {
+    "hook": "老师提扯着嗓子喊上课",
+    "main": "teacher就是提扯！",
+    "cta": "提扯的老师就是teacher！"
+  },
+  "title": "老师=提扯？笑死我了😂",
+  "description": "老师提扯着嗓子喊你上课！teacher秒记！ #英语单词 #搞笑记忆 #儿童英语",
+  "tags": [
+    "英语单词",
+    "老师",
+    "teacher",
+    "搞笑记忆",
+    "儿童动画"
+  ],
+  "duration": 10,
+  "episode_number": 58,
+  "_source_word": "teacher"
+}

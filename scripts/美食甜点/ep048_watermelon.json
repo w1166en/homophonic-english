@@ -1,0 +1,27 @@
+{
+  "word": "watermelon",
+  "phonetic": "/ˈwɔːtərmelən/",
+  "meaning": "西瓜",
+  "homophone": "我的没伦",
+  "memory_hook": "西瓜我的没伦，吃了还想吃！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute cartoon boy sits at a picnic table with a huge watermelon in front of him. He tries to lift it but it's too heavy. He looks at his friend and says in Chinese: \"这个西瓜太大了，我搬不动！\" The friend says in Chinese: \"你试试看，肯定行！\" The boy strains and falls backward, saying in Chinese: \"我的没伦！\" Vibrant colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy lying on the ground, looking at the watermelon. He suddenly has a lightbulb moment, eyes widen. He says the English word: \"watermelon!\" Then says in Chinese: \"watermelon就是我的没伦！\" He laughs and gives a thumbs up to the camera. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "dark, scary, realistic, horror, low quality, distorted, text on screen, multiple scenes",
+  "voiceover": {
+    "hook": "男孩：这个西瓜太大了，我搬不动！朋友：你试试看，肯定行！男孩：我的没伦！",
+    "main": "男孩突然说：watermelon！原来watermelon就是我的没伦！",
+    "cta": "男孩大笑：西瓜我的没伦，吃了还想吃！"
+  },
+  "title": "🍉西瓜我的没伦！笑喷了",
+  "description": "学单词watermelon，谐音记忆法超搞笑！ #英语启蒙 #搞笑视频 #儿童英语",
+  "tags": [
+    "watermelon",
+    "英语启蒙",
+    "谐音记忆",
+    "搞笑教学",
+    "儿童动画"
+  ],
+  "duration": 10,
+  "episode_number": 48,
+  "_source_word": "watermelon"
+}

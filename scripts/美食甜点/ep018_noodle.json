@@ -1,0 +1,27 @@
+{
+  "word": "noodle",
+  "phonetic": "/ˈnuːdl/",
+  "meaning": "面条",
+  "homophone": "牛的",
+  "memory_hook": "面条太牛了，一口就上瘾！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute cartoon boy sits at a dinner table, looking at a giant bowl of steaming noodles. He picks up a chopstick, struggles to pick up a single noodle, and it slips back into the bowl, splashing soup on his face. He wipes his face and says in Chinese: '这面条也太滑了吧！' His mom says in Chinese: '快吃吧，凉了就不好吃了！' The boy takes a big bite, eyes light up, and says in Chinese: '哇塞，这面条也太牛了！' Exaggerated expressions, warm kitchen lighting.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy at the dinner table, holding a big forkful of noodles mid-air. He pauses, has a lightbulb moment, and points at the noodles excitedly. He says the English word: 'noodle!' Then says in Chinese: '原来noodle就是牛的！' He slurps the noodles happily and gives a thumbs up to the camera with a big grin. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "No text on screen, no static frames, no scary or ugly characters, no messy backgrounds, no multiple scene changes.",
+  "voiceover": {
+    "hook": "Boy: '哇塞，这面条也太牛了！'",
+    "main": "Boy: 'noodle！原来noodle就是牛的！'",
+    "cta": "Boy: '面条牛的，我记住了！'"
+  },
+  "title": "🍜面条太牛了！1秒记住noodle",
+  "description": "搞笑谐音记单词，noodle=牛的！面条牛不牛？评论区告诉我！ #英语启蒙 #趣味英语 #亲子教育",
+  "tags": [
+    "英语启蒙",
+    "趣味英语",
+    "亲子教育",
+    "单词记忆",
+    "谐音梗"
+  ],
+  "duration": 10,
+  "episode_number": 18,
+  "_source_word": "noodle"
+}

@@ -1,0 +1,27 @@
+{
+  "word": "super",
+  "phonetic": "/ˈsuːpər/",
+  "meaning": "超级",
+  "homophone": "苏坡",
+  "memory_hook": "苏坡曼就是超级英雄！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy in a cape stands in a park, flexing his muscles. He looks at a small puddle and says in Chinese: '我要跳过这个水坑！' He jumps but lands with a splash, getting wet. He looks embarrassed and says in Chinese: '哎，这跳得也太苏坡了吧！' Vibrant colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy in the park, wet and smiling. He suddenly has a lightbulb moment, eyes widen. He says the English word: 'super!' Then says in Chinese: '原来苏坡就是超级的意思！' He strikes a superhero pose and gives a thumbs up. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "static, blurry, text overlay, multiple scenes, realistic style, dark lighting, scary elements, low quality",
+  "voiceover": {
+    "hook": "小男孩说中文：'我要跳过这个水坑！' 然后摔进水坑说：'这跳得也太苏坡了吧！'",
+    "main": "小男孩突然说英文单词：'super!' 然后说中文：'原来苏坡就是超级的意思！'",
+    "cta": "小男孩摆出超级英雄姿势说：'跟我一起学，超级简单！'"
+  },
+  "title": "💪苏坡=超级？笑到肚子疼！",
+  "description": "用谐音梗秒记单词super！看小男孩如何从水坑里发现超级秘密～ #英语学习 #搞笑 #谐音梗",
+  "tags": [
+    "英语学习",
+    "谐音梗",
+    "儿童英语",
+    "搞笑动画",
+    "super"
+  ],
+  "duration": 10,
+  "episode_number": 39,
+  "_source_word": "super"
+}

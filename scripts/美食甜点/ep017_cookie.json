@@ -1,0 +1,27 @@
+{
+  "word": "cookie",
+  "phonetic": "/ˈkʊki/",
+  "meaning": "饼干",
+  "homophone": "哭唧",
+  "memory_hook": "饼干碎了，哭唧唧",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon girl holds a beautiful chocolate chip cookie, about to take a bite. Suddenly, the cookie slips from her hand and falls to the floor, breaking into pieces. She stares at it with a shocked and sad face. She says in Chinese: \"我的饼干碎了！呜呜呜我好难过！\" She starts sniffling and rubbing her eyes. Vibrant colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon girl kneeling beside the broken cookie, still looking sad. Suddenly she has a lightbulb moment, eyes widen. She says the English word: \"cookie!\" Then says in Chinese: \"饼干碎了，哭唧，cookie就是哭唧！\" She laughs and gives a thumbs up to the camera. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "blurry, low quality, static, text on screen, multiple scenes, realistic style",
+  "voiceover": {
+    "hook": "小女孩说中文：\"我的饼干碎了！呜呜呜我好难过！\"",
+    "main": "小女孩说英文单词：\"cookie!\" 然后说中文：\"饼干碎了，哭唧，cookie就是哭唧！\"",
+    "cta": "小女孩说中文：\"cookie就是哭唧，记住了吗？\""
+  },
+  "title": "🍪饼干碎了就哭唧？笑死！",
+  "description": "1秒记住cookie=哭唧！🍪 跟着萌娃学单词 #英语启蒙 #搞笑记忆法",
+  "tags": [
+    "英语启蒙",
+    "搞笑记忆",
+    "儿童英语",
+    "饼干",
+    "cookie"
+  ],
+  "duration": 10,
+  "episode_number": 17,
+  "_source_word": "cookie"
+}

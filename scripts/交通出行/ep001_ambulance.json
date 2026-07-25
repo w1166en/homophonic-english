@@ -1,0 +1,27 @@
+{
+  "word": "ambulance",
+  "phonetic": "/ˈæmbjələns/",
+  "meaning": "救护车",
+  "homophone": "俺不能死",
+  "memory_hook": "俺不能死，快叫救护车！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy is playing soccer in a park. He kicks the ball too hard and falls down, clutching his knee in pain. A friend runs over and asks in Chinese: \"你没事吧？要不要叫救护车？\" The boy looks worried and says in Chinese: \"快叫啊！俺不能死！\" Vibrant colors, exaggerated expressions, soft grass background.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy on the grass, still holding his knee. A bright ambulance with flashing lights arrives. The boy's eyes widen with realization. He says the English word: \"ambulance!\" Then says in Chinese: \"原来 ambulance 就是俺不能死！\" He laughs and gives a thumbs up to the camera. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "No scary or dark elements, no static frames, no text overlays, no multiple scene switches, no realistic violence, no low quality rendering, no missing character expressions.",
+  "voiceover": {
+    "hook": "朋友：你没事吧？要不要叫救护车？\n男孩：快叫啊！俺不能死！",
+    "main": "男孩：ambulance！",
+    "cta": "男孩：原来 ambulance 就是俺不能死！哈哈！"
+  },
+  "title": "🚑俺不能死？一秒记住ambulance！",
+  "description": "用谐音梗爆笑记住救护车ambulance！ #英语单词 #谐音记忆法 #儿童英语 #搞笑学习",
+  "tags": [
+    "英语单词",
+    "谐音记忆",
+    "儿童英语",
+    "搞笑学习",
+    "ambulance"
+  ],
+  "duration": 10,
+  "episode_number": 1,
+  "_source_word": "ambulance"
+}

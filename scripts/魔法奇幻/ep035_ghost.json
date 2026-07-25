@@ -1,0 +1,27 @@
+{
+  "word": "ghost",
+  "phonetic": "/ɡəʊst/",
+  "meaning": "鬼",
+  "homophone": "够死他",
+  "memory_hook": "看到鬼，喊“够死他”吓跑他！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy is walking home at night holding a flashlight. He hears a scary noise and looks around nervously. Suddenly, a funny white ghost pops out from behind a tree, waving its arms. The boy jumps back and shouts in Chinese: \"天哪！有鬼！够死他！够死他！\" The ghost looks confused. Vibrant colors, exaggerated expressions, spooky but cute atmosphere.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy standing in front of the confused white ghost. The boy suddenly has a lightbulb moment, eyes widen with realization. He points at the ghost and says the English word: \"ghost!\" Then says in Chinese: \"原来ghost就是够死他！\" The ghost nods happily and the boy laughs, giving a thumbs up to the camera. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "scary horror, realistic violence, dark shadows, blood, weapons, sad expressions, static scene, text overlay, multiple scenes, low resolution",
+  "voiceover": {
+    "hook": "小男孩：天哪！有鬼！够死他！够死他！",
+    "main": "小男孩：ghost！",
+    "cta": "小男孩：原来ghost就是够死他！记住了！"
+  },
+  "title": "👻鬼见愁！一招记住ghost",
+  "description": "看到鬼喊“够死他”就对了！ #英语单词 #搞笑记忆法 #ghost",
+  "tags": [
+    "英语学习",
+    "儿童英语",
+    "单词记忆",
+    "搞笑动画",
+    "ghost"
+  ],
+  "duration": 10,
+  "episode_number": 35,
+  "_source_word": "ghost"
+}

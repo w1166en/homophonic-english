@@ -1,0 +1,27 @@
+{
+  "word": "bounce",
+  "phonetic": "/baʊns/",
+  "meaning": "弹跳",
+  "homophone": "绑死",
+  "memory_hook": "绑死了还弹跳，太搞笑了！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy is playing with a red bouncy ball in a sunny park. He tries to bounce it but the ball gets stuck in a tree branch. He climbs up, grabs the ball, and gets his shoelace tangled in the branch. He hangs upside down, struggling. He shouts in Chinese: \"哎呀我的鞋带绑死了！\" Vibrant colors, exaggerated expressions, comedic timing.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy hanging upside down from the tree branch, still tangled. He suddenly has a lightbulb moment, eyes widen. He says the English word: \"bounce!\" Then says in Chinese: \"原来绑死了就是bounce！\" He starts bouncing up and down on the branch like a spring, laughing. Camera zoom in on his happy face, vibrant colors, comedic timing.",
+  "negative_prompt": "static image, low quality, blurry, text on screen, multiple scenes, realistic style, scary elements",
+  "voiceover": {
+    "hook": "男孩大喊：哎呀我的鞋带绑死了！",
+    "main": "男孩突然说：bounce！原来绑死了就是bounce！",
+    "cta": "绑死了还弹跳，记得bounce是弹跳哦！"
+  },
+  "title": "🎈绑死了还能弹跳？笑疯了！",
+  "description": "一个鞋带绑死的小男孩，教你记住bounce=弹跳！#趣味英语 #少儿英语 #搞笑动画",
+  "tags": [
+    "趣味英语",
+    "少儿英语",
+    "搞笑动画",
+    "单词记忆",
+    "英语启蒙"
+  ],
+  "duration": 10,
+  "episode_number": 6,
+  "_source_word": "bounce"
+}

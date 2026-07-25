@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Generated data
+uploads/
+cartoons/
+videos/
+_old_scripts_trash/
+publish_queue/
+progress.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

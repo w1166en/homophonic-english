@@ -1,0 +1,27 @@
+{
+  "word": "surprise",
+  "phonetic": "/sərˈpraɪz/",
+  "meaning": "惊喜",
+  "homophone": "色破来死",
+  "memory_hook": "颜色破了，来个惊喜！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy is wrapping a birthday gift with colorful wrapping paper. He pulls the paper too tight and it rips loudly. He looks shocked and says in Chinese: \"哎呀！颜色破了！\" The paper falls apart, revealing a toy inside. He gasps and says in Chinese: \"完了完了！\" Vibrant colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy holding the ripped gift paper. Suddenly his eyes light up with a big smile. He says the English word: \"surprise!\" Then says in Chinese: \"原来颜色破了就是惊喜！\" He laughs and holds up the toy happily. Camera zoom in on his joyful face, confetti falls, comedic timing.",
+  "negative_prompt": "No scary elements, no dark colors, no violence, no text on screen, no realistic human faces, no low resolution.",
+  "voiceover": {
+    "hook": "男孩：哎呀！颜色破了！完了完了！",
+    "main": "男孩：surprise！",
+    "cta": "男孩：原来颜色破了就是惊喜！记住了！"
+  },
+  "title": "🎉颜色破了就是惊喜！",
+  "description": "surprise=色破来死，一秒记住！ #趣味英语 #英语启蒙 #儿童英语",
+  "tags": [
+    "surprise",
+    "英语单词",
+    "谐音记忆",
+    "儿童动画",
+    "趣味学习"
+  ],
+  "duration": 10,
+  "episode_number": 51,
+  "_source_word": "surprise"
+}

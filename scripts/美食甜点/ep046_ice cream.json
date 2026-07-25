@@ -1,0 +1,27 @@
+{
+  "word": "ice cream",
+  "phonetic": "/aɪs kriːm/",
+  "meaning": "冰淇淋",
+  "homophone": "爱死可淋",
+  "memory_hook": "爱死可淋的冰淇淋，爱死了！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A little boy sits at a colorful ice cream shop counter, drooling. The shopkeeper hands him a giant cone with three scoops. The boy takes a big lick, eyes roll back in bliss. He hugs the cone and shouts in Chinese: \"老板我太爱这个冰淇淋了！我要爱死可淋它！\" Vibrant colors, exaggerated happy expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little boy at the ice cream counter, holding the melting cone. He suddenly freezes, eyes light up with realization. He says the English word: \"ice cream!\" Then says in Chinese: \"原来ice cream就是爱死可淋！\" He laughs and gives a double thumbs up to the camera, sprinkles flying around. Camera zoom in, comedic timing.",
+  "negative_prompt": "No scary elements, no violence, no sad expressions, no text on screen, no static poses, no blurry animation, no realistic style",
+  "voiceover": {
+    "hook": "老板我太爱这个冰淇淋了！我要爱死可淋它！",
+    "main": "ice cream！",
+    "cta": "原来ice cream就是爱死可淋！"
+  },
+  "title": "🍦爱死可淋的冰淇淋！",
+  "description": "原来冰淇淋叫ice cream！爱死可淋啦！🍦 #趣味英语 #儿童英语启蒙",
+  "tags": [
+    "趣味英语",
+    "儿童英语",
+    "冰淇淋",
+    "icecream",
+    "英语谐音"
+  ],
+  "duration": 10,
+  "episode_number": 46,
+  "_source_word": "ice cream"
+}

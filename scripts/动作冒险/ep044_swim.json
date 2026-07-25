@@ -1,0 +1,27 @@
+{
+  "word": "swim",
+  "phonetic": "/swɪm/",
+  "meaning": "游泳",
+  "homophone": "死喂母",
+  "memory_hook": "死喂母，游泳也要小心啊！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cartoon boy in a swimming pool, wearing floaties. His mom is on the poolside holding a sandwich. The boy is splashing wildly and shouting in Chinese: \"妈妈我快淹死了！\" The mom rolls her eyes and says in Chinese: \"让你好好学游泳，你非要玩水！\" The boy grabs the pool edge, panting, and says in Chinese: \"我真的要死了，快喂我吃的！\" Vibrant colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same cartoon boy in the pool, catching his breath. He suddenly has a lightbulb moment, eyes widen, and says the English word: \"swim!\" Then says in Chinese: \"原来swim就是死喂母，差点淹死我！\" He laughs awkwardly and gives a thumbs up to the camera. His mom shakes her head, smiling. Camera zoom in, vibrant colors, comedic timing.",
+  "negative_prompt": "No scary elements, no realistic violence, no adult themes, no water monsters, no drowning scene, no dark colors.",
+  "voiceover": {
+    "hook": "Boy: \"妈妈我快淹死了！\" Mom: \"让你好好学游泳！\" Boy: \"我要死了，快喂我吃的！\"",
+    "main": "Boy says the English word: \"swim!\" Then says: \"原来swim就是死喂母！\"",
+    "cta": "Boy: \"死喂母，游泳也要小心哦！哈哈！\""
+  },
+  "title": "🏊 游泳=死喂母？笑死了！",
+  "description": "死喂母，游泳记得带妈妈！ #英语谐音 #儿童英语 #搞笑记忆法",
+  "tags": [
+    "英语单词",
+    "谐音记忆",
+    "儿童动画",
+    "搞笑教学",
+    "游泳"
+  ],
+  "duration": 10,
+  "episode_number": 44,
+  "_source_word": "swim"
+}

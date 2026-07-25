@@ -1,0 +1,27 @@
+{
+  "word": "penguin",
+  "phonetic": "/ˈpeŋɡwɪn/",
+  "meaning": "企鹅",
+  "homophone": "盼归",
+  "memory_hook": "企鹅盼归，等家人回家",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute little penguin stands alone on an ice floe in Antarctica, looking sad. Another penguin friend slides over and says in Chinese: \"小企鹅你怎么一个人在这里？\" The little penguin looks at the horizon and says in Chinese: \"我在等爸爸妈妈回家，好盼归啊！\" Snowflakes falling, warm sunset colors, exaggerated sad expression.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little penguin on the ice floe, suddenly sees two adult penguins waddling towards him from the distance. His eyes light up with joy. He shouts the English word: \"penguin!\" Then says in Chinese: \"原来penguin就是盼归，企鹅盼归！\" He runs and hugs his parents, happy tears. Camera zoom in, warm glow, comedic heartwarming timing.",
+  "negative_prompt": "ugly, scary, dark, low quality, blurry, distorted, violent, scary animals, realistic, photorealistic",
+  "voiceover": {
+    "hook": "小企鹅说：\"我在等爸爸妈妈回家，好盼归啊！\"",
+    "main": "企鹅突然喊出英文单词：penguin！",
+    "cta": "原来penguin就是盼归，企鹅盼归！记住了吗？"
+  },
+  "title": "🐧企鹅=盼归？笑死我了！",
+  "description": "企鹅盼归，谐音记单词太绝了！ #英语学习 #儿童英语 #搞笑教学",
+  "tags": [
+    "英语单词",
+    "谐音记忆",
+    "儿童教育",
+    "企鹅",
+    "搞笑学习"
+  ],
+  "duration": 10,
+  "episode_number": 33,
+  "_source_word": "penguin"
+}

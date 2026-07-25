@@ -1,0 +1,27 @@
+{
+  "word": "dragon",
+  "phonetic": "/ˈdræɡən/",
+  "meaning": "龙",
+  "homophone": "拽根",
+  "memory_hook": "拽着龙尾巴，好拽根！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute little boy is playing in a grassy field. He sees a big green dragon with wings and gets scared. The dragon roars playfully. The boy grabs the dragon's tail and pulls hard, shouting in Chinese: '哎呀这龙好重啊，我拽不动！' The dragon looks back with a funny surprised face. Vibrant colors, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same little boy still holding the dragon's tail. He suddenly has a lightbulb moment, eyes light up. He says the English word: 'dragon!' Then says in Chinese: '拽根就是dragon！拽龙尾巴！' He laughs and gives a thumbs up. The dragon nods happily. Camera zoom in on boy's face, comedic timing, vibrant colors.",
+  "negative_prompt": "static scene, multiple scene changes, text overlay, realistic style, scary monsters, dark lighting, low quality, distorted characters",
+  "voiceover": {
+    "hook": "哎呀这龙好重啊，我拽不动！",
+    "main": "dragon！拽根就是dragon！",
+    "cta": "拽龙尾巴，记住dragon！"
+  },
+  "title": "🐉拽根就是dragon！",
+  "description": "搞笑谐音记单词，dragon就是拽根！#英语启蒙 #趣味记忆 #儿童动画",
+  "tags": [
+    "英语启蒙",
+    "趣味记忆",
+    "儿童动画",
+    "dragon",
+    "谐音记单词"
+  ],
+  "duration": 10,
+  "episode_number": 20,
+  "_source_word": "dragon"
+}

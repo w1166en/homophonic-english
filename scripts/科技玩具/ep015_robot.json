@@ -1,0 +1,27 @@
+{
+  "word": "robot",
+  "phonetic": "/ˈrəʊbɒt/",
+  "meaning": "机器人",
+  "homophone": "肉爆头",
+  "memory_hook": "机器人用肉爆你的头！",
+  "video_prompt_part1": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. A cute boy is playing with toy blocks in his room. He builds a funny-looking robot with a square head. He pats the robot's head and says in Chinese: \"嘿小机器人，你的头怎么像个肉包子！\" The robot's head suddenly inflates like a balloon. The boy jumps back in surprise and shouts in Chinese: \"哇！要肉爆头了！\" Warm cozy room, soft shadows, exaggerated expressions.",
+  "video_prompt_part2": "Pixar-style 3D cartoon animation, cinematic lighting, child-friendly, 9:16 vertical format. Same boy in his room, pointing at the robot with wide eyes. The robot's head is about to pop. The boy suddenly has a realization, claps his hands and says the English word: \"robot!\" Then he laughs and says in Chinese: \"原来肉爆头就是robot！\" He hugs the robot and the robot calms down. Camera zoom in on the boy's happy face, comedic timing, vibrant colors.",
+  "negative_prompt": "ugly, scary, dark, violent, real human faces, text, watermark, blurry, low quality, distorted, horror elements, static scene, no movement",
+  "voiceover": {
+    "hook": "男孩：\"嘿小机器人，你的头怎么像个肉包子！\" 机器人头变大。男孩：\"哇！要肉爆头了！\"",
+    "main": "男孩突然喊出英文单词：\"robot!\" 然后说：\"原来肉爆头就是robot！\"",
+    "cta": "男孩笑着抱机器人：\"记住啦！robot就是肉爆头！\""
+  },
+  "title": "🤖肉爆头？机器人？笑疯了！",
+  "description": "用谐音梗学单词，一秒记住robot！ #英语启蒙 #搞笑谐音 #儿童英语 #趣味学习",
+  "tags": [
+    "英语启蒙",
+    "谐音记忆",
+    "robot",
+    "儿童英语",
+    "趣味学习"
+  ],
+  "duration": 10,
+  "episode_number": 15,
+  "_source_word": "robot"
+}
