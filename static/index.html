@@ -22,7 +22,7 @@ body {
 .card-title { font-size: 17px; font-weight: 700; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
 .icon { font-size: 22px; }
 
-/* API Key 设置 */
+/* 服务配置 */
 .settings-toggle {
   display: flex; align-items: center; justify-content: center; gap: 6px;
   color: rgba(255,255,255,.8); font-size: 13px; cursor: pointer;
@@ -32,32 +32,37 @@ body {
 .settings-toggle .arrow { transition: transform .3s; display: inline-block; }
 .settings-toggle .arrow.open { transform: rotate(180deg); }
 .settings-card {
-  display: none; background: white; border-radius: 18px; padding: 20px;
+  display: none; background: white; border-radius: 18px; padding: 16px;
   margin-bottom: 14px; box-shadow: 0 6px 24px rgba(0,0,0,.1);
 }
 .settings-card.active { display: block; }
-.settings-card .card-title { font-size: 16px; }
-.key-group { margin-bottom: 12px; }
-.key-group label {
-  display: flex; align-items: center; gap: 6px;
-  font-size: 12px; font-weight: 600; color: #555; margin-bottom: 4px;
+.settings-card .card-title { font-size: 16px; margin-bottom: 10px; }
+.svc-tabs { display: flex; gap: 4px; margin-bottom: 12px; }
+.svc-tab {
+  flex: 1; padding: 8px 4px; border: none; border-radius: 8px;
+  font-size: 11px; font-weight: 700; cursor: pointer;
+  background: #f0f0f0; color: #888; transition: all .2s; text-align: center;
+  white-space: nowrap;
 }
-.key-group label .key-badge {
-  font-size: 10px; background: #667eea; color: white;
-  padding: 1px 6px; border-radius: 4px; font-weight: 700;
+.svc-tab.active { background: linear-gradient(135deg, #667eea, #764ba2); color: white; }
+.svc-section { display: none; }
+.svc-section.active { display: block; }
+.svc-field { margin-bottom: 8px; }
+.svc-field label {
+  display: block; font-size: 11px; font-weight: 600; color: #777; margin-bottom: 2px;
 }
-.key-group input {
-  width: 100%; padding: 10px 12px; border: 2px solid #e8e8e8;
-  border-radius: 10px; font-size: 13px; outline: none;
+.svc-field input {
+  width: 100%; padding: 8px 10px; border: 1.5px solid #e8e8e8;
+  border-radius: 8px; font-size: 12px; outline: none;
   font-family: "Courier New", monospace; transition: border-color .3s;
 }
-.key-group input:focus { border-color: #667eea; }
-.key-group input::placeholder { font-family: inherit; color: #ccc; }
-.key-group .key-hint { font-size: 11px; color: #999; margin-top: 3px; }
-.key-group .key-hint a { color: #667eea; text-decoration: none; }
+.svc-field input:focus { border-color: #667eea; }
+.svc-field input::placeholder { font-family: inherit; color: #ccc; font-size: 11px; }
+.svc-hint { font-size: 10px; color: #aaa; margin-top: 2px; }
+.svc-hint a { color: #667eea; text-decoration: none; }
 .key-status {
   display: flex; align-items: center; gap: 6px; padding: 8px 12px;
-  border-radius: 10px; font-size: 12px; font-weight: 600; margin-top: 4px;
+  border-radius: 10px; font-size: 12px; font-weight: 600; margin-top: 8px;
 }
 .key-status.ok { background: #e8f5e9; color: #2e7d32; }
 .key-status.empty { background: #fff3e0; color: #e65100; }
@@ -238,30 +243,72 @@ body {
     <p>拍照 → 变卡通 → 选单词 → AI生成专属教学动画</p>
   </div>
 
-  <!-- API Key 设置入口 -->
+  <!-- 服务配置入口 -->
   <div class="settings-toggle" onclick="toggleSettings()">
-    <span>🔑 API Key 设置</span>
+    <span>⚙️ 服务配置（API地址/Key/模型）</span>
     <span class="arrow" id="settingsArrow">▼</span>
   </div>
 
   <div class="settings-card" id="settingsCard">
-    <div class="card-title"><span class="icon">🔑</span> 填入你的 API Key</div>
-    <div class="key-group">
-      <label><span class="key-badge">1</span> 阿里云百炼（卡通化）</label>
-      <input type="text" id="keyDashscope" placeholder="sk-xxxxxxxxxxxxxxxx" oninput="updateKeyStatus()">
-      <div class="key-hint">用于照片卡通化 · <a href="https://bailian.console.aliyun.com/" target="_blank">免费注册获取</a></div>
+    <div class="card-title"><span class="icon">⚙️</span> 服务配置</div>
+    <div class="svc-tabs">
+      <button class="svc-tab active" onclick="switchSvcTab(0)">卡通化</button>
+      <button class="svc-tab" onclick="switchSvcTab(1)">脚本创作</button>
+      <button class="svc-tab" onclick="switchSvcTab(2)">视频生成</button>
     </div>
-    <div class="key-group">
-      <label><span class="key-badge">2</span> DeepSeek（脚本创作）</label>
-      <input type="text" id="keyDeepseek" placeholder="sk-xxxxxxxxxxxxxxxx" oninput="updateKeyStatus()">
-      <div class="key-hint">用于 AI 写脚本 · <a href="https://platform.deepseek.com/" target="_blank">注册即送额度</a></div>
+
+    <!-- 卡通化 -->
+    <div class="svc-section active" id="svcCartoon">
+      <div class="svc-field">
+        <label>API 地址</label>
+        <input type="text" id="cartoonUrl" placeholder="https://dashscope.aliyuncs.com" oninput="updateKeyStatus()">
+      </div>
+      <div class="svc-field">
+        <label>API Key</label>
+        <input type="text" id="cartoonKey" placeholder="sk-xxxxxxxxxxxxxxxx" oninput="updateKeyStatus()">
+        <div class="svc-hint">阿里云百炼 · <a href="https://bailian.console.aliyun.com/" target="_blank">免费注册获取</a></div>
+      </div>
+      <div class="svc-field">
+        <label>模型名称</label>
+        <input type="text" id="cartoonModel" placeholder="wanx2.1-imageedit" oninput="updateKeyStatus()">
+      </div>
     </div>
-    <div class="key-group">
-      <label><span class="key-badge">3</span> Agnes AI（视频生成）</label>
-      <input type="text" id="keyAgnes" placeholder="sk-xxxxxxxxxxxxxxxx" oninput="updateKeyStatus()">
-      <div class="key-hint">用于 AI 生成视频 · <a href="https://agnes-ai.com/" target="_blank">免费无限生成</a></div>
+
+    <!-- 脚本创作 -->
+    <div class="svc-section" id="svcScript">
+      <div class="svc-field">
+        <label>API 地址</label>
+        <input type="text" id="scriptUrl" placeholder="https://api.deepseek.com/v1" oninput="updateKeyStatus()">
+      </div>
+      <div class="svc-field">
+        <label>API Key</label>
+        <input type="text" id="scriptKey" placeholder="sk-xxxxxxxxxxxxxxxx" oninput="updateKeyStatus()">
+        <div class="svc-hint">DeepSeek · <a href="https://platform.deepseek.com/" target="_blank">注册即送额度</a></div>
+      </div>
+      <div class="svc-field">
+        <label>模型名称</label>
+        <input type="text" id="scriptModel" placeholder="deepseek-chat" oninput="updateKeyStatus()">
+      </div>
     </div>
-    <div class="key-status ok" id="keyStatus">✅ 当前使用服务器默认 Key，也可填入自己的 Key</div>
+
+    <!-- 视频生成 -->
+    <div class="svc-section" id="svcVideo">
+      <div class="svc-field">
+        <label>API 地址</label>
+        <input type="text" id="videoUrl" placeholder="https://apihub.agnes-ai.com" oninput="updateKeyStatus()">
+      </div>
+      <div class="svc-field">
+        <label>API Key</label>
+        <input type="text" id="videoKey" placeholder="sk-xxxxxxxxxxxxxxxx" oninput="updateKeyStatus()">
+        <div class="svc-hint">Agnes AI · <a href="https://agnes-ai.com/" target="_blank">免费无限生成</a></div>
+      </div>
+      <div class="svc-field">
+        <label>模型名称</label>
+        <input type="text" id="videoModel" placeholder="agnes-video-v2.0" oninput="updateKeyStatus()">
+      </div>
+    </div>
+
+    <div class="key-status ok" id="keyStatus">✅ 留空则使用服务器默认配置，也可填入自己的配置</div>
   </div>
 
   <!-- 步骤指示 -->
@@ -383,33 +430,56 @@ let selectedFile = null;
 let cartoonUid = null;
 let wordsData = {};
 
-// ── API Key 设置 ──
+// ── 服务配置 ──
 function toggleSettings() {
   const card = document.getElementById('settingsCard');
   const arrow = document.getElementById('settingsArrow');
   card.classList.toggle('active');
   arrow.classList.toggle('open');
 }
+function switchSvcTab(idx) {
+  const tabs = document.querySelectorAll('.svc-tab');
+  const sections = document.querySelectorAll('.svc-section');
+  tabs.forEach((t, i) => t.classList.toggle('active', i === idx));
+  sections.forEach((s, i) => s.classList.toggle('active', i === idx));
+}
 function getKeys() {
   return {
-    dashscope: document.getElementById('keyDashscope').value.trim(),
-    deepseek: document.getElementById('keyDeepseek').value.trim(),
-    agnes: document.getElementById('keyAgnes').value.trim(),
+    cartoon: {
+      url: document.getElementById('cartoonUrl').value.trim(),
+      key: document.getElementById('cartoonKey').value.trim(),
+      model: document.getElementById('cartoonModel').value.trim(),
+    },
+    script: {
+      url: document.getElementById('scriptUrl').value.trim(),
+      key: document.getElementById('scriptKey').value.trim(),
+      model: document.getElementById('scriptModel').value.trim(),
+    },
+    video: {
+      url: document.getElementById('videoUrl').value.trim(),
+      key: document.getElementById('videoKey').value.trim(),
+      model: document.getElementById('videoModel').value.trim(),
+    },
   };
 }
 function updateKeyStatus() {
-  const keys = getKeys();
+  const cfg = getKeys();
   const el = document.getElementById('keyStatus');
-  const filled = [keys.dashscope, keys.deepseek, keys.agnes].filter(Boolean).length;
-  if (filled === 3) {
+  const all = [
+    cfg.cartoon.url, cfg.cartoon.key, cfg.cartoon.model,
+    cfg.script.url, cfg.script.key, cfg.script.model,
+    cfg.video.url, cfg.video.key, cfg.video.model,
+  ];
+  const filled = all.filter(Boolean).length;
+  if (filled === 0) {
     el.className = 'key-status ok';
-    el.textContent = '✅ 已填入全部 3 个 API Key，将使用你的 Key';
-  } else if (filled > 0) {
-    el.className = 'key-status empty';
-    el.textContent = '⚠️ 已填入 ' + filled + '/3 个 Key，未填的使用服务器默认值';
+    el.textContent = '✅ 留空则使用服务器默认配置，也可填入自己的配置';
+  } else if (filled === 9) {
+    el.className = 'key-status ok';
+    el.textContent = '✅ 已填入全部 9 项配置，将使用你的自定义配置';
   } else {
-    el.className = 'key-status ok';
-    el.textContent = '✅ 当前使用服务器默认 Key，也可填入自己的 Key';
+    el.className = 'key-status empty';
+    el.textContent = '⚠️ 已填入 ' + filled + '/9 项，未填项使用服务器默认值';
   }
 }
 
@@ -441,8 +511,10 @@ async function convertCartoon() {
 
   const form = new FormData();
   form.append('photo', selectedFile);
-  const keys = getKeys();
-  if (keys.dashscope) form.append('dashscope_key', keys.dashscope);
+  const cfg = getKeys();
+  if (cfg.cartoon.url) form.append('cartoon_url', cfg.cartoon.url);
+  if (cfg.cartoon.key) form.append('cartoon_key', cfg.cartoon.key);
+  if (cfg.cartoon.model) form.append('cartoon_model', cfg.cartoon.model);
 
   try {
     const resp = await fetch('/cartoon', { method: 'POST', body: form });
@@ -545,16 +617,19 @@ async function generateVideo() {
   }, 3000);
 
   try {
+    const cfg = getKeys();
+    const body = { word: word, uid: cartoonUid };
+    if (cfg.script.url) body.script_url = cfg.script.url;
+    if (cfg.script.key) body.script_key = cfg.script.key;
+    if (cfg.script.model) body.script_model = cfg.script.model;
+    if (cfg.video.url) body.video_url = cfg.video.url;
+    if (cfg.video.key) body.video_key = cfg.video.key;
+    if (cfg.video.model) body.video_model = cfg.video.model;
+
     const resp = await fetch('/generate', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        word: word,
-        uid: cartoonUid,
-        dashscope_key: getKeys().dashscope,
-        deepseek_key: getKeys().deepseek,
-        agnes_key: getKeys().agnes,
-      }),
+      body: JSON.stringify(body),
     });
     const data = await resp.json();
     clearInterval(timer);

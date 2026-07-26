@@ -62,7 +62,9 @@ def cartoon():
         return jsonify({"error": "没有收到照片"}), 400
 
     photo = request.files["photo"]
-    ds_key_override = request.form.get("dashscope_key", "").strip() or None
+    ds_key_override = request.form.get("cartoon_key", "").strip() or None
+    ds_base_override = request.form.get("cartoon_url", "").strip() or None
+    model_override = request.form.get("cartoon_model", "").strip() or None
     ext = Path(photo.filename).suffix.lower() if photo.filename else ".jpg"
     if ext not in (".jpg", ".jpeg", ".png", ".webp"):
         ext = ".jpg"
@@ -76,12 +78,12 @@ def cartoon():
 
     try:
         # 1) 上传到 DashScope OSS
-        img_url = upload_to_oss(str(filepath), ds_key_override)
+        img_url = upload_to_oss(str(filepath), ds_key_override, ds_base_override)
         if not img_url:
             return jsonify({"error": "图片上传OSS失败"}), 500
 
-        # 2) 调用 wanx2.1-imageedit 卡通化
-        cartoon_result = cartoonize(img_url, ds_key_override)
+        # 2) 调用卡通化
+        cartoon_result = cartoonize(img_url, ds_key_override, ds_base_override, model_override)
         if not cartoon_result:
             return jsonify({"error": "卡通化失败，请稍后重试"}), 500
 
@@ -118,10 +120,13 @@ def generate():
     word_str = data.get("word", "").strip()
     uid = data.get("uid", "").strip()
 
-    # 用户可选 API Key 覆盖
-    ds_key = data.get("dashscope_key", "").strip() or None
-    deepseek_key = data.get("deepseek_key", "").strip() or None
-    agnes_key = data.get("agnes_key", "").strip() or None
+    # 用户可选 API 配置覆盖
+    script_url = data.get("script_url", "").strip() or None
+    script_key = data.get("script_key", "").strip() or None
+    script_model = data.get("script_model", "").strip() or None
+    video_url = data.get("video_url", "").strip() or None
+    video_key = data.get("video_key", "").strip() or None
+    video_model = data.get("video_model", "").strip() or None
 
     if not word_str:
         return jsonify({"error": "请选择一个单词"}), 400
@@ -158,7 +163,7 @@ def generate():
     try:
         # ── Step 1: DeepSeek 生成脚本 ──
         print("[Step 1] DeepSeek 生成脚本...")
-        script = generate_script(word_entry, deepseek_key)
+        script = generate_script(word_entry, script_key, script_url, script_model)
         if not script:
             return jsonify({"error": "脚本生成失败，请重试"}), 500
 
@@ -171,11 +176,11 @@ def generate():
 
         # ── Step 2: 第一段 i2v ──
         print("[Step 2] Agnes AI 图生视频 Part1...")
-        task1 = submit_i2v_task(img_url, prompt1, agnes_key)
+        task1 = submit_i2v_task(img_url, prompt1, video_key, video_url, video_model)
         if not task1:
             return jsonify({"error": "视频Part1提交失败"}), 500
         print(f"  task1={task1}")
-        clip1_url = poll_agnes_task(task1, agnes_key)
+        clip1_url = poll_agnes_task(task1, video_key, video_url)
         if not clip1_url:
             return jsonify({"error": "视频Part1生成失败"}), 500
 
@@ -187,11 +192,11 @@ def generate():
 
         # ── Step 3: 第二段 i2v ──
         print("[Step 3] Agnes AI 图生视频 Part2...")
-        task2 = submit_i2v_task(img_url, prompt2, agnes_key)
+        task2 = submit_i2v_task(img_url, prompt2, video_key, video_url, video_model)
         if not task2:
             return jsonify({"error": "视频Part2提交失败"}), 500
         print(f"  task2={task2}")
-        clip2_url = poll_agnes_task(task2, agnes_key)
+        clip2_url = poll_agnes_task(task2, video_key, video_url)
         if not clip2_url:
             return jsonify({"error": "视频Part2生成失败"}), 500
 
@@ -240,14 +245,15 @@ def serve_video(filename):
 #  辅助函数
 # ════════════════════════════════════════════
 
-def upload_to_oss(filepath, ds_key_override=None):
+def upload_to_oss(filepath, ds_key_override=None, ds_base_override=None):
     """上传图片到 DashScope OSS，返回公网URL"""
     ds_key = ds_key_override or CONFIG["dashscope_api_key"]
+    ds_base = ds_base_override or "https://dashscope.aliyuncs.com"
     headers = {"Authorization": f"Bearer {ds_key}"}
 
     with open(filepath, "rb") as f:
         resp = requests.post(
-            "https://dashscope.aliyuncs.com/api/v1/files",
+            f"{ds_base}/api/v1/files",
             headers=headers,
             files={"file": ("photo.jpg", f, "image/jpeg")},
             data={"purpose": "file-extract"},
@@ -261,7 +267,7 @@ def upload_to_oss(filepath, ds_key_override=None):
 
     file_id = uploads[0]["file_id"]
     resp = requests.get(
-        f"https://dashscope.aliyuncs.com/api/v1/files/{file_id}",
+        f"{ds_base}/api/v1/files/{file_id}",
         headers=headers,
         timeout=10,
     )
@@ -270,16 +276,18 @@ def upload_to_oss(filepath, ds_key_override=None):
     return url
 
 
-def cartoonize(img_url, ds_key_override=None):
-    """DashScope wanx2.1-imageedit 卡通化"""
+def cartoonize(img_url, ds_key_override=None, ds_base_override=None, model_override=None):
+    """DashScope 卡通化"""
     ds_key = ds_key_override or CONFIG["dashscope_api_key"]
+    ds_base = ds_base_override or "https://dashscope.aliyuncs.com"
+    model = model_override or "wanx2.1-imageedit"
     headers = {
         "Authorization": f"Bearer {ds_key}",
         "Content-Type": "application/json",
         "X-DashScope-Async": "enable",
     }
     payload = {
-        "model": "wanx2.1-imageedit",
+        "model": model,
         "input": {
             "image_url": img_url,
         },
@@ -290,7 +298,7 @@ def cartoonize(img_url, ds_key_override=None):
 
     print("  提交卡通化任务...")
     resp = requests.post(
-        "https://dashscope.aliyuncs.com/api/v1/services/aigc/image2image/image-synthesis",
+        f"{ds_base}/api/v1/services/aigc/image2image/image-synthesis",
         json=payload,
         headers=headers,
         timeout=30,
@@ -303,7 +311,7 @@ def cartoonize(img_url, ds_key_override=None):
 
     # 轮询等待结果
     print(f"  卡通化任务: {task_id}")
-    poll_url = f"https://dashscope.aliyuncs.com/api/v1/tasks/{task_id}"
+    poll_url = f"{ds_base}/api/v1/tasks/{task_id}"
     poll_headers = {"Authorization": f"Bearer {ds_key}"}
 
     for i in range(60):  # 最多等2分钟
@@ -331,10 +339,11 @@ def cartoonize(img_url, ds_key_override=None):
     return None
 
 
-def generate_script(word_entry, deepseek_key_override=None):
+def generate_script(word_entry, key_override=None, base_override=None, model_override=None):
     """DeepSeek 生成视频脚本"""
-    api_key = deepseek_key_override or CONFIG["script_api_key"]
-    api_base = CONFIG["script_api_base"]
+    api_key = key_override or CONFIG["script_api_key"]
+    api_base = base_override or CONFIG["script_api_base"]
+    model = model_override or CONFIG.get("script_model", "deepseek-chat")
 
     # 加载 prompt 模板
     prompt_file = PROMPTS_DIR / "script_writer_prompt.md"
@@ -362,7 +371,7 @@ def generate_script(word_entry, deepseek_key_override=None):
         "Authorization": f"Bearer {api_key}",
     }
     payload = {
-        "model": "deepseek-chat",
+        "model": model,
         "messages": [
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": user_msg},
@@ -402,11 +411,11 @@ def generate_script(word_entry, deepseek_key_override=None):
     return None
 
 
-def submit_i2v_task(img_url, prompt, agnes_key_override=None):
+def submit_i2v_task(img_url, prompt, key_override=None, base_override=None, model_override=None):
     """提交 Agnes AI 图生视频任务"""
-    agnes_key = agnes_key_override or CONFIG["agnes_api_key"]
-    agnes_base = CONFIG["agnes_api_base"]
-    model = CONFIG.get("agnes_video_model", "agnes-video-v2.0")
+    agnes_key = key_override or CONFIG["agnes_api_key"]
+    agnes_base = base_override or CONFIG["agnes_api_base"]
+    model = model_override or CONFIG.get("agnes_video_model", "agnes-video-v2.0")
 
     headers = {
         "Content-Type": "application/json",
@@ -430,10 +439,10 @@ def submit_i2v_task(img_url, prompt, agnes_key_override=None):
     return data.get("task_id") or data.get("id")
 
 
-def poll_agnes_task(task_id, agnes_key_override=None, max_wait=300):
+def poll_agnes_task(task_id, key_override=None, base_override=None, max_wait=300):
     """轮询 Agnes AI 任务状态"""
-    agnes_key = agnes_key_override or CONFIG["agnes_api_key"]
-    agnes_base = CONFIG["agnes_api_base"]
+    agnes_key = key_override or CONFIG["agnes_api_key"]
+    agnes_base = base_override or CONFIG["agnes_api_base"]
     url = f"{agnes_base}/v1/videos/{task_id}"
     headers = {"Authorization": f"Bearer {agnes_key}"}
 
